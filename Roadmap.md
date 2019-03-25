@@ -10,6 +10,6 @@
 >- 4 dubbo-go mesh based on k8s and istio
 >- 5 Some Java service features such as  
    
-    - Delayed service exposure
-    - Generalization of reference
-    - connection postpone
+  - Delayed service exposure
+  - Generalization of reference
+  - connection postpone
