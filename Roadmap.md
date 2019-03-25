@@ -2,13 +2,14 @@
 >- 2 reconstruct registry to use zookeeper and eureka;
 >- 3 compatible with [dubbo v2.7.x](https://github.com/apache/incubator-dubbo/tree/2.7.1-release)    
  
-     * current limiting fuse
-     * service degraded 
-     * tracing
-     * metrics
+* current limiting fuse
+* service degraded 
+* tracing
+* metrics
+
 >- 4 dubbo-go mesh based on k8s and istio
 >- 5 Some Java service features such as  
    
-     * Delayed service exposure
-     * Generalization of reference
-     * connection postpone
+* Delayed service exposure
+* Generalization of reference
+* connection postpone
