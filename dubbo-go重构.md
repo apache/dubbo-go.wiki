@@ -75,16 +75,16 @@
 
 目标：封装 RPC 调用，以 Invocation, Result 为中心，可扩展接口为 Protocol, Invoker, Exporter
 
-现状：jsonrpc&dubbo 分别有client和server的实现。
+现状：jsonrpc&dubbo 分别有client和server的实现，rpc调用（invoker）、连接\传输(transport)、序列化(serialize)层未抽象。
 
 任务：
-①将protocol的调用层抽象出来，提供refer、exporter方法导出dubbo/httpInvoker以及dubbo/httpExporter。
+①将protocol的rpc调用层抽象出来，提供refer、exporter方法导出dubbo/httpInvoker以及dubbo/httpExporter。
 
 ②实现dubbo/httpExporter的Handler逻辑。
 
 ③支持调用端/服务端invoke filter，抽象filter接口、实现java现有实现。
 
-### exchange 信息交换层：1.0版本暂不计划实现（需要讨论确认）
+### exchange 信息交换层：1.0版本暂不计划实现（需要讨论确认）我们go基于getty将以下三层已经全部封装。。暂时不建议拆。
 ### transport 网络传输层：1.0版本暂不计划实现（需要讨论确认）
 ### serialize 数据序列化层：1.0版本暂不计划实现（需要讨论确认）
 
