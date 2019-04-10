@@ -9,7 +9,7 @@
 ## 1.框架设计：
 
 遵循dubbo-java的分层框架设计，但具体每层的实现可能会不一致，可能是由于语言特性的差异，如proxy层；也有可能是由于历史版本已经实现功能而非重构必要，如registry层。但是每层的主要功能、开放给其他模块的方法不变。
-     
+     ![框架设计](https://raw.githubusercontent.com/wiki/dubbo/dubbo-go/dubbo-go%E9%87%8D%E6%9E%84-%E6%A1%86%E6%9E%B6%E8%AE%BE%E8%AE%A1.jpg)
 ## 2.各层说明：
 
 config 配置层：对外配置接口，以 ServiceConfig, ReferenceConfig 为中心，在使用时可以显式初始化配置类，也可以放于init方法中隐式初始化。
