@@ -33,11 +33,10 @@
 现状：周子庆提供客户端代理服务的解决思路，服务端代理在dubbo和jsonrpc server中已经提供。
 
 任务：
-①先抽象一个ProxyFactory支持可扩展。
 
-②需要将服务端代理抽离。
-
-③新写一个客户端代理服务
+* ①先抽象一个ProxyFactory支持可扩展。
+* ②需要将服务端代理抽离。
+* ③新写一个客户端代理服务
 
 ### registry 注册中心层：
 目标：封装每一个服务地址的注册与发现，以服务 URL 为中心，可扩展接口为Protocol,Registry,Listener,ServiceURL。目前默认实现为zookeeper已经完成。
@@ -45,6 +44,7 @@
 现状：已经实现，但是目前的listener方法为所有service共用一个监听，导致上层无法支持一个service多个注册中心的需求，需要修改。目前未实现protocol接口。
 
 任务：
+
 ①修改listener实现为每个service一个监听，并实现一个service多个注册中心的配置。
 
 ②实现RegistryDirectory，作为客户端serviceURL缓存，传入到clusterInvoker/protocolInvoker。
@@ -63,6 +63,7 @@
 现状：clusterInvoker有一个简单实现。
 
 任务：
+
 ①实现RegistryDirectory的路由策略，以及可扩展支持。
 
 ②抽象clusterInvoker，实现failover/failfast等java已有扩展实现。
@@ -79,9 +80,11 @@
 
 任务：
 
-* ①将protocol的rpc调用层抽象出来，提供refer、exporter方法导出dubbo/httpInvoker以及dubbo/httpExporter。
-* ②实现dubbo/httpExporter的Handler逻辑。
-* ③支持调用端/服务端invoke filter，抽象filter接口、实现java现有实现。
+①将protocol的rpc调用层抽象出来，提供refer、exporter方法导出dubbo/httpInvoker以及dubbo/httpExporter。
+
+②实现dubbo/httpExporter的Handler逻辑。
+
+③支持调用端/服务端invoke filter，抽象filter接口、实现java现有实现。
 
 ### 我们go的dubbo协议基于getty将以下三层已经全部封装。暂时不建议拆。
 ### exchange 信息交换层：1.0版本暂不计划实现（需要讨论确认）http实现的json协议因为基于go http/net实现，所以只能暂时不支持异步调用。
