@@ -81,6 +81,7 @@
 
 ②实现dubbo/httpExporter的Handler逻辑。
 
+③支持调用端/服务端invoke filter，抽象filter接口、实现java现有实现。
 
 ### exchange 信息交换层：1.0版本暂不计划实现（需要讨论确认）
 ### transport 网络传输层：1.0版本暂不计划实现（需要讨论确认）
