@@ -10,6 +10,7 @@
 
 遵循dubbo-java的分层框架设计，但具体每层的实现可能会不一致，可能是由于语言特性的差异，如proxy层；也有可能是由于历史版本已经实现功能而非重构必要，如registry层。但是每层的主要功能、开放给其他模块的方法不变。
 ![框架设计](https://raw.githubusercontent.com/wiki/dubbo/dubbo-go/dubbo-go%E9%87%8D%E6%9E%84-%E6%A1%86%E6%9E%B6%E8%AE%BE%E8%AE%A1.jpg)
+
 ## 2.各层说明：
 
 ### 扩展支持：
@@ -34,9 +35,11 @@
 
 任务：
 
-* ①先抽象一个ProxyFactory支持可扩展。
-* ②需要将服务端代理抽离。
-* ③新写一个客户端代理服务
+①先抽象一个ProxyFactory支持可扩展。
+
+②需要将服务端代理抽离。
+
+③新写一个客户端代理服务
 
 ### registry 注册中心层：
 目标：封装每一个服务地址的注册与发现，以服务 URL 为中心，可扩展接口为Protocol,Registry,Listener,ServiceURL。目前默认实现为zookeeper已经完成。
@@ -86,10 +89,10 @@
 
 ③支持调用端/服务端invoke filter，抽象filter接口、实现java现有实现。
 
-### 我们go的dubbo协议基于getty将以下三层已经全部封装。暂时不建议拆。
-### exchange 信息交换层：1.0版本暂不计划实现（需要讨论确认）http实现的json协议因为基于go http/net实现，所以只能暂时不支持异步调用。
-### transport 网络传输层：1.0版本暂不计划实现（需要讨论确认）
-### serialize 数据序列化层：1.0版本暂不计划实现（需要讨论确认）
+>-  我们go的dubbo协议基于getty将以下三层已经全部封装。暂时不建议拆。
+>-  exchange 信息交换层：1.0版本暂不计划实现（需要讨论确认）http实现的json协议因为基于go http/net实现，所以只能暂时不支持异步调用。
+>-  transport 网络传输层：1.0版本暂不计划实现（需要讨论确认）
+>-  serialize 数据序列化层：1.0版本暂不计划实现（需要讨论确认）
 
 ## 3.关系说明：
 
