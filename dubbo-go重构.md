@@ -42,10 +42,10 @@
 ### registry 注册中心层：
 目标：封装每一个服务地址的注册与发现，以服务 URL 为中心，扩展接口为RegistryProtocol,Registry,Listener,ServiceURL。目前默认实现为zookeeper已经完成。
 
-现状：已经实现，但是目前的listener方法为所有service共用一个监听，需要修改。目前未实现protocol接口。
+现状：已经实现，但是目前的listener方法为所有service共用一个监听，导致上层无法支持一个service多个注册中心的需求，需要修改。目前未实现protocol接口。
 
 任务：
-①修改listener实现为每个service一个监听。
+①修改listener实现为每个service一个监听，并实现一个service多个注册中心的配置。
 
 ②实现RegistryDirectory，作为客户端serviceURL缓存，传入到clusterInvoker/protocolInvoker。
 
