@@ -12,18 +12,72 @@
 ![框架设计](https://raw.githubusercontent.com/wiki/dubbo/dubbo-go/dubbo-go%E9%87%8D%E6%9E%84-%E6%A1%86%E6%9E%B6%E8%AE%BE%E8%AE%A1.jpg)
 ## 2.各层说明：
 
-config 配置层：对外配置接口，以 ServiceConfig, ReferenceConfig 为中心，在使用时可以显式初始化配置类，也可以放于init方法中隐式初始化。
+### config 配置层：
 
-proxy 服务代理层：服务接口透明代理，通过golang reflect.MakeFunc显式为用户自定义服务interface生成客户端代理服务（社区周子庆贡献）；通过golang reflect.MethodCall返回ServiceInvoker为用户自定义服务生成服务端代理服务，供protocol层Handler直接调用，以ServiceProxy 为中心，扩展接口为 ProxyFactory。
+目标：对外配置接口，以 ServiceConfig, ReferenceConfig 为中心，在使用时可以显式初始化配置类，也可以放于init方法中隐式初始化。
 
-registry 注册中心层：封装服务地址的注册与发现，以服务 URL 为中心，扩展接口为Registry, RegistryListener,ServiceURL。
+现状：当前开发分支有ProviderServiceConfig\ServiceConfig与之对应，目前的作用只是用来描述一个service。
 
-cluster 路由层：封装多个提供者的路由及负载均衡，并桥接注册中心，以 Invoker 为中心，扩展接口为 Cluster, Directory, Router, LoadBalance。
+任务：需要修改升级作为consumer和provider端的初始化入口，包含初始化多个protocol单例对象和返回invoker、exporter对象等过程。
 
-monitor 监控层：1.0版本暂不实现（需要讨论确认）
+### proxy 服务代理层：
+目标：服务接口透明代理，生成客户端代理服务（通过golang reflect显式将consumer service代理为ReferenceConfig.refer返回的invoker入门）；为用户自定义服务生成服务端代理服务（通过golang reflect调用privider service实现方法，包装生成ServiceInvoker，供protocol层Handler直接调用）以ServiceProxy 为中心，扩展接口为 ProxyFactory。
 
-protocol 远程调用层：封装 RPC 调用，以 Invocation, Result 为中心，扩展接口为 Protocol, Invoker, Exporter
-（待补充）
+现状：周子庆提供客户端代理服务的解决思路，服务端代理在dubbo和jsonrpc server中已经提供。
+
+任务：
+①先抽象一个ProxyFactory支持可扩展。
+
+②需要将服务端代理抽离。
+
+③新写一个客户端代理服务
+
+### registry 注册中心层：
+目标：封装每一个服务地址的注册与发现，以服务 URL 为中心，扩展接口为RegistryProtocol,Registry,Listener,ServiceURL。目前默认实现为zookeeper已经完成。
+
+现状：已经实现，但是目前的listener方法为所有service共用一个监听，需要修改。目前未实现protocol接口。
+
+任务：
+①修改listener实现为每个service一个监听。
+
+②实现RegistryDirectory，作为客户端serviceURL缓存，传入到clusterInvoker/protocolInvoker。
+
+③实现protocol接口，为config层提供调用入口。
+
+④protocol refer方法，生成service对应的clusterInvoker/protocolInvoker。
+
+⑤protocol export方法，生成service对应的protocolExporter。
+
+
+### cluster 路由层：
+
+目标：封装多个提供者的路由及负载均衡，并桥接注册中心，以 Invoker 为中心，扩展接口为 Cluster, Directory, Router, LoadBalance。
+
+现状：clusterInvoker有一个简单实现。
+
+任务：
+①实现RegistryDirectory的路由策略，以及可扩展支持。
+
+②抽象clusterInvoker，round_robin&random等实现方式，以及可扩展支持。
+
+
+### monitor 监控层：1.0版本暂不计划实现（需要讨论确认）
+
+### protocol 远程调用层：
+
+目标：封装 RPC 调用，以 Invocation, Result 为中心，扩展接口为 Protocol, Invoker, Exporter
+
+现状：jsonrpc&dubbo 分别有client和server的实现。
+
+任务：
+①将protocol的调用层抽象出来，提供refer、exporter方法导出dubbo/httpInvoker以及dubbo/httpExporter。
+
+②实现dubbo/httpExporter的Handler逻辑。
+
+
+### exchange 信息交换层：1.0版本暂不计划实现（需要讨论确认）
+### transport 网络传输层：1.0版本暂不计划实现（需要讨论确认）
+### serialize 数据序列化层：1.0版本暂不计划实现（需要讨论确认）
 
 ## 3.关系说明：
 
