@@ -12,6 +12,13 @@
 ![框架设计](https://raw.githubusercontent.com/wiki/dubbo/dubbo-go/dubbo-go%E9%87%8D%E6%9E%84-%E6%A1%86%E6%9E%B6%E8%AE%BE%E8%AE%A1.jpg)
 ## 2.各层说明：
 
+### 扩展支持：
+目标：可以实现java版本中定义的全部扩展点的扩展性支持，实现代码无侵入扩展。
+
+现状：借鉴了go-micro中的pluggable思路，扩展点扩展需要对接口进行实现，并在引用的项目中的init方法中通过setDefaultxxx覆盖默认实现。
+
+任务：进一步封装，引入java实现的extention概念，实现一个全局单例对象。
+
 ### config 配置层：
 
 目标：对外配置接口，以 ServiceConfig, ReferenceConfig 为中心，在使用时可以显式初始化配置类，也可以放于init方法中隐式初始化。
