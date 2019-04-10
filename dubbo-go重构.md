@@ -28,7 +28,7 @@
 任务：需要修改升级作为consumer和provider端的初始化入口，包含初始化多个protocol单例对象和返回invoker、exporter对象等过程。
 
 ### proxy 服务代理层：
-目标：服务接口透明代理，生成客户端代理服务（通过golang reflect显式将consumer service代理为ReferenceConfig.refer返回的invoker入门）；为用户自定义服务生成服务端代理服务（通过golang reflect调用privider service实现方法，包装生成ServiceInvoker，供protocol层Handler直接调用）以ServiceProxy 为中心，扩展接口为 ProxyFactory。
+目标：服务接口透明代理，生成客户端代理服务（通过golang reflect显式将consumer service代理为ReferenceConfig.refer返回的invoker入门）；为用户自定义服务生成服务端代理服务（通过golang reflect调用privider service实现方法，包装生成ServiceInvoker，供protocol层Handler直接调用）以ServiceProxy 为中心，可扩展接口为 ProxyFactory。
 
 现状：周子庆提供客户端代理服务的解决思路，服务端代理在dubbo和jsonrpc server中已经提供。
 
@@ -40,7 +40,7 @@
 ③新写一个客户端代理服务
 
 ### registry 注册中心层：
-目标：封装每一个服务地址的注册与发现，以服务 URL 为中心，扩展接口为RegistryProtocol,Registry,Listener,ServiceURL。目前默认实现为zookeeper已经完成。
+目标：封装每一个服务地址的注册与发现，以服务 URL 为中心，可扩展接口为Protocol,Registry,Listener,ServiceURL。目前默认实现为zookeeper已经完成。
 
 现状：已经实现，但是目前的listener方法为所有service共用一个监听，导致上层无法支持一个service多个注册中心的需求，需要修改。目前未实现protocol接口。
 
@@ -58,21 +58,22 @@
 
 ### cluster 路由层：
 
-目标：封装多个提供者的路由及负载均衡，并桥接注册中心，以 Invoker 为中心，扩展接口为 Cluster, Directory, Router, LoadBalance。
+目标：封装多个提供者的路由及负载均衡，并桥接注册中心，以 Invoker 为中心，可扩展接口为 Cluster, ~~Directory,~~ Router, LoadBalance。
 
 现状：clusterInvoker有一个简单实现。
 
 任务：
 ①实现RegistryDirectory的路由策略，以及可扩展支持。
 
-②抽象clusterInvoker，round_robin&random等实现方式，以及可扩展支持。
+②抽象clusterInvoker，实现failover/failfast等java已有扩展实现。
 
+③抽象客户端负载均衡，实现round_robin&random等java已有扩展实现。
 
 ### monitor 监控层：1.0版本暂不计划实现（需要讨论确认）
 
 ### protocol 远程调用层：
 
-目标：封装 RPC 调用，以 Invocation, Result 为中心，扩展接口为 Protocol, Invoker, Exporter
+目标：封装 RPC 调用，以 Invocation, Result 为中心，可扩展接口为 Protocol, Invoker, Exporter
 
 现状：jsonrpc&dubbo 分别有client和server的实现。
 
