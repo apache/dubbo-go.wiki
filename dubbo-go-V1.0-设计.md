@@ -1,8 +1,6 @@
 # 重构思路：
 
-借鉴dobbo-java分层设计，v1.0版本需要实现dubbo-java的主要功能以及实现dubbo可扩展点的易扩展性。尽量较少非必须的功能，以及现阶段难以拆分并对使用无感知（可以后续版本再来拆分而对使用者无感知）的分层。
-
-以下借鉴自dubbo design：[dubbo框架设计](http://dubbo.apache.org/zh-cn/docs/dev/design.html)
+借鉴 dubbo 分层设计，v1.0 版本需要实现 dubbo 的主要功能以及实现dubbo可扩展点的易扩展性。尽量较少非必须的功能，以及现阶段难以拆分并对使用无感知（可以后续版本再来拆分而对使用者无感知）的分层。
 
 ***
 
@@ -107,3 +105,7 @@ Proxy 层封装了所有接口的透明化代理，而在其它层都以 Invoker
 Registry 和 Monitor 实际上不算一层，而是一个独立的节点，只是为了全局概览，用层的方式画在一起。
 
 ## 4.模块分包（待讨论）
+
+## 参考资料
+
+>- 1 [dubbo框架设计](http://dubbo.apache.org/zh-cn/docs/dev/design.html)
