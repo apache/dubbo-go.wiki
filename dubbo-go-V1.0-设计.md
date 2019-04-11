@@ -1,6 +1,6 @@
 # 重构思路：
 
-借鉴 dubbo 分层设计，v1.0 版本需要实现 dubbo 的主要功能以及实现dubbo可扩展点的易扩展性。尽量较少非必须的功能，以及现阶段难以拆分并对使用无感知（可以后续版本再来拆分而对使用者无感知）的分层。
+借鉴 dubbo 分层设计，v1.0 版本需要实现 dubbo 的主要功能以及实现 dubbo 可扩展点的易扩展性。尽量较少非必须的功能，以及现阶段难以拆分并对使用无感知（可以后续版本再来拆分而对使用者无感知）的分层。
 
 ***
 
@@ -33,43 +33,43 @@
 
 任务：
 
-①先抽象一个ProxyFactory支持可扩展。
+①先抽象一个 ProxyFactory 支持可扩展。
 
 ②需要将服务端代理抽离。
 
 ③新写一个客户端代理服务
 
 ### registry 注册中心层：
-目标：封装每一个服务地址的注册与发现，以服务 URL 为中心，可扩展接口为Protocol,Registry,Listener,ServiceURL。目前默认实现为zookeeper已经完成。
+目标：封装每一个服务地址的注册与发现，以服务 URL 为中心，可扩展接口为  Protocol,Registry,Listener,ServiceURL。目前默认实现为zookeeper已经完成。
 
-现状：已经实现，但是目前的listener方法为所有service共用一个监听，导致上层无法支持一个service多个注册中心的需求，需要修改。目前未实现protocol接口。
+现状：已经实现，但是目前的 listener 方法为所有 service 共用一个监听，导致上层无法支持一个 service 多个注册中心的需求，需要修改。目前未实现 protocol 接口。
 
 任务：
 
-①修改listener实现为每个service一个监听，并实现一个service多个注册中心的配置。
+①修改 listener 实现为每个 service 一个监听，并实现一个 service 多个注册中心的配置。
 
-②实现RegistryDirectory，作为客户端serviceURL缓存，传入到clusterInvoker/protocolInvoker。
+②实现 RegistryDirectory，作为客户端 serviceURL 缓存，传入到 clusterInvoker/protocolInvoker。
 
-③实现protocol接口，为config层提供调用入口。
+③实现 protocol 接口，为 config 层提供调用入口。
 
-④protocol refer方法，生成service对应的clusterInvoker/protocolInvoker。
+④ protocol refer 方法，生成 service 对应的 clusterInvoker/protocolInvoker。
 
-⑤protocol export方法，生成service对应的protocolExporter。
+⑤ protocol export 方法，生成 service 对应的 protocolExporter。
 
 
 ### cluster 路由层：
 
 目标：封装多个提供者的路由及负载均衡，并桥接注册中心，以 Invoker 为中心，可扩展接口为 Cluster, ~~Directory,~~ Router, LoadBalance。
 
-现状：clusterInvoker有一个简单实现。
+现状：clusterInvoker 有一个简单实现。
 
 任务：
 
-①实现RegistryDirectory的路由策略，以及可扩展支持。
+①实现 RegistryDirectory 的路由策略，以及可扩展支持。
 
-②抽象clusterInvoker，实现failover/failfast等java已有扩展实现。
+②抽象 clusterInvoker，实现 failover/failfast 等 Java 已有扩展实现。
 
-③抽象客户端负载均衡，实现round_robin&random等java已有扩展实现。
+③抽象客户端负载均衡，实现 round_robin/random 等 Java 已有扩展实现。
 
 ### monitor 监控层：1.0版本暂不计划实现（需要讨论确认）
 
