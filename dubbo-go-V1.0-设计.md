@@ -108,4 +108,4 @@ Registry 和 Monitor 实际上不算一层，而是一个独立的节点，只�
 
 ## 参考资料
 
->- 1 [dubbo框架设计](http://dubbo.apache.org/zh-cn/docs/dev/design.html)
+>- 1 [dubbo 框架设计](http://dubbo.apache.org/zh-cn/docs/dev/design.html)
