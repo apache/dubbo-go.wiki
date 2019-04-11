@@ -6,30 +6,30 @@
 
 ## 1.框架设计：
 
-遵循dubbo-java的分层框架设计，但具体每层的实现可能会不一致，可能是由于语言特性的差异，如proxy层；也有可能是由于历史版本已经实现功能而非重构必要，如registry层。但是每层的主要功能、开放给其他模块的方法不变。
+遵循 dubbo 的分层框架设计，但具体每层的实现可能会不一致，可能是由于语言特性的差异，如 proxy 层；也有可能是由于历史版本已经实现功能而非重构必要，如 registry 层。但是每层的主要功能、开放给其他模块的方法不变。
 ![框架设计](https://raw.githubusercontent.com/wiki/dubbo/dubbo-go/dubbo-go%E9%87%8D%E6%9E%84-%E6%A1%86%E6%9E%B6%E8%AE%BE%E8%AE%A1.jpg)
 
 ## 2.各层说明：
 
 ### 扩展支持：
-目标：可以实现java版本中定义的全部扩展点的扩展性支持，实现代码无侵入扩展。
+目标：可以实现 java 版本中定义的全部扩展点的扩展性支持，实现代码无侵入扩展。
 
-现状：扩展点扩展需要对接口进行实现，并在引用的项目中的init方法中通过setDefaultxxx覆盖默认实现。
+现状：扩展点扩展需要对接口进行实现，并在引用的项目中的 init 方法中通过 setDefaultXXX 覆盖默认实现。
 
-任务：进一步封装，引入java实现的extention概念，实现一个全局单例对象。
+任务：进一步封装，引入 Java 实现的 extention 概念，实现一个全局单例对象。
 
 ### config 配置层：
 
-目标：对外配置接口，以 ServiceConfig, ReferenceConfig 为中心，在使用时可以显式初始化配置类，也可以放于init方法中隐式初始化。
+目标：对外配置接口，以 ServiceConfig/ReferenceConfig 为中心，在使用时可以显式初始化配置类，也可以放于 init 方法中隐式初始化。
 
-现状：当前开发分支有ProviderServiceConfig\ServiceConfig与之对应，目前的作用只是用来描述一个service。
+现状：当前开发分支有 ProviderServiceConfig/ServiceConfig 与之对应，目前的作用只是用来描述一个 service。
 
-任务：需要修改升级作为consumer和provider端的初始化入口，包含初始化多个protocol单例对象和返回invoker、exporter对象等过程。
+任务：需要修改升级作为 consumer 和 provider 端的初始化入口，包含初始化多个 protocol 单例对象和返回 invoker、exporter 对象等过程。
 
 ### proxy 服务代理层：
-目标：服务接口透明代理，生成客户端代理服务（通过golang reflect显式将consumer service代理为ReferenceConfig.refer返回的invoker入门）；为用户自定义服务生成服务端代理服务（通过golang reflect调用privider service实现方法，包装生成ServiceInvoker，供protocol层Handler直接调用）以ServiceProxy 为中心，可扩展接口为 ProxyFactory。
+目标：服务接口透明代理，生成客户端代理服务（通过 golang reflect 显式将 consumer service 代理为 ReferenceConfig.refer 返回的 invoker 入门）；为用户自定义服务生成服务端代理服务（通过 golang reflect 调用 privider service 实现方法，包装生成 ServiceInvoker，供 protocol 层 Handler 直接调用）以 ServiceProxy 为中心，可扩展接口为 ProxyFactory。
 
-现状：周子庆提供客户端代理服务的解决思路，服务端代理在dubbo和jsonrpc server中已经提供。
+现状：周子庆提供客户端代理服务的解决思路，服务端代理在 dubbo 和 jsonrpc server 中已经提供。
 
 任务：
 
