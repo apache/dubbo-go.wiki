@@ -7,12 +7,12 @@
 ## 1.框架设计：
 
 遵循 dubbo 的分层框架设计，但具体每层的实现可能会不一致，可能是由于语言特性的差异，如 proxy 层；也有可能是由于历史版本已经实现功能而非重构必要，如 registry 层。但是每层的主要功能、开放给其他模块的方法不变。
-![框架设计](https://raw.githubusercontent.com/wiki/dubbo/dubbo-go/dubbo-go%E9%87%8D%E6%9E%84-%E6%A1%86%E6%9E%B6%E8%AE%BE%E8%AE%A1.jpg)
+![框架设计](https://raw.githubusercontent.com/wiki/dubbo/dubbo-Go/dubbo-Go%E9%87%8D%E6%9E%84-%E6%A1%86%E6%9E%B6%E8%AE%BE%E8%AE%A1.jpg)
 
 ## 2.各层说明：
 
 ### 扩展支持：
-目标：可以实现 java 版本中定义的全部扩展点的扩展性支持，实现代码无侵入扩展。
+目标：可以实现 Java 版本中定义的全部扩展点的扩展性支持，实现代码无侵入扩展。
 
 现状：扩展点扩展需要对接口进行实现，并在引用的项目中的 init 方法中通过 setDefaultXXX 覆盖默认实现。
 
@@ -27,9 +27,9 @@
 任务：需要修改升级作为 consumer 和 provider 端的初始化入口，包含初始化多个 protocol 单例对象和返回 invoker、exporter 对象等过程。
 
 ### proxy 服务代理层：
-目标：服务接口透明代理，生成客户端代理服务（通过 golang reflect 显式将 consumer service 代理为 ReferenceConfig.refer 返回的 invoker 入门）；为用户自定义服务生成服务端代理服务（通过 golang reflect 调用 privider service 实现方法，包装生成 ServiceInvoker，供 protocol 层 Handler 直接调用）以 ServiceProxy 为中心，可扩展接口为 ProxyFactory。
+目标：服务接口透明代理，生成客户端代理服务（通过 Golang reflect 显式将 consumer service 代理为 ReferenceConfig.refer 返回的 invoker 入门）；为用户自定义服务生成服务端代理服务（通过 Golang reflect 调用 privider service 实现方法，包装生成 ServiceInvoker，供 protocol 层 Handler 直接调用）以 ServiceProxy 为中心，可扩展接口为 ProxyFactory。
 
-现状：周子庆提供客户端代理服务的解决思路，服务端代理在 dubbo 和 jsonrpc server 中已经提供。
+现状：周子庆提供客户端代理服务的解决思路，服务端代理在 dubbo 和 jsonRPC server 中已经提供。
 
 任务：
 
@@ -77,18 +77,18 @@
 
 目标：封装 RPC 调用，以 Invocation/Result 为中心，可扩展接口为 Protocol/Invoker/Exporter
 
-现状：jsonrpc/dubbo 分别有  client和 server 的实现，rpc 调用（invoker）、连接\传输(transport)、序列化(serialize)层未抽象。
+现状：jsonRPC/dubbo 分别有  client和 server 的实现，RPC 调用（invoker）、连接\传输(transport)、序列化(serialize)层未抽象。
 
 任务：
 
-①将 protocol 的 rpc 调用层抽象出来，提供 refer/exporter 方法导出 dubbo/httpInvoker 以及 dubbo/httpExporter。
+①将 protocol 的 RPC 调用层抽象出来，提供 refer/exporter 方法导出 dubbo/httpInvoker 以及 dubbo/httpExporter。
 
 ②实现 dubbo/httpExporter 的 Handler 逻辑。
 
-③支持调用端/服务端 invoke filter，抽象 filter 接口、实现 java 现有实现。
+③支持调用端/服务端 invoke filter，抽象 filter 接口、实现 Java 现有实现。
 
->-  go 的 dubbo 协议基于 getty 将以下三层已经全部封装。暂时不建议拆。
->-  exchange 信息交换层：1.0版本暂不计划实现（需要讨论确认）http 实现的 json 协议因为基于 go http/net 实现，所以只能暂时不支持异步调用。
+>-  Go 的 dubbo 协议基于 getty 将以下三层已经全部封装。暂时不建议拆。
+>-  exchange 信息交换层：1.0版本暂不计划实现（需要讨论确认）http 实现的 json 协议因为基于 Go http/net 实现，所以只能暂时不支持异步调用。
 >-  transport 网络传输层：1.0 版本暂不计划实现（需要讨论确认）
 >-  serialize 数据序列化层：1.0 版本暂不计划实现（需要讨论确认）
 
