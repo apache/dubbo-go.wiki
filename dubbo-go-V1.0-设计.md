@@ -75,22 +75,22 @@
 
 ### protocol 远程调用层：
 
-目标：封装 RPC 调用，以 Invocation, Result 为中心，可扩展接口为 Protocol, Invoker, Exporter
+目标：封装 RPC 调用，以 Invocation/Result 为中心，可扩展接口为 Protocol/Invoker/Exporter
 
-现状：jsonrpc&dubbo 分别有client和server的实现，rpc调用（invoker）、连接\传输(transport)、序列化(serialize)层未抽象。
+现状：jsonrpc/dubbo 分别有  client和 server 的实现，rpc 调用（invoker）、连接\传输(transport)、序列化(serialize)层未抽象。
 
 任务：
 
-①将protocol的rpc调用层抽象出来，提供refer、exporter方法导出dubbo/httpInvoker以及dubbo/httpExporter。
+①将 protocol 的 rpc 调用层抽象出来，提供 refer/exporter 方法导出 dubbo/httpInvoker 以及 dubbo/httpExporter。
 
-②实现dubbo/httpExporter的Handler逻辑。
+②实现 dubbo/httpExporter 的 Handler 逻辑。
 
-③支持调用端/服务端invoke filter，抽象filter接口、实现java现有实现。
+③支持调用端/服务端 invoke filter，抽象 filter 接口、实现 java 现有实现。
 
->-  我们go的dubbo协议基于getty将以下三层已经全部封装。暂时不建议拆。
->-  exchange 信息交换层：1.0版本暂不计划实现（需要讨论确认）http实现的json协议因为基于go http/net实现，所以只能暂时不支持异步调用。
->-  transport 网络传输层：1.0版本暂不计划实现（需要讨论确认）
->-  serialize 数据序列化层：1.0版本暂不计划实现（需要讨论确认）
+>-  go 的 dubbo 协议基于 getty 将以下三层已经全部封装。暂时不建议拆。
+>-  exchange 信息交换层：1.0版本暂不计划实现（需要讨论确认）http 实现的 json 协议因为基于 go http/net 实现，所以只能暂时不支持异步调用。
+>-  transport 网络传输层：1.0 版本暂不计划实现（需要讨论确认）
+>-  serialize 数据序列化层：1.0 版本暂不计划实现（需要讨论确认）
 
 ## 3.关系说明：
 
