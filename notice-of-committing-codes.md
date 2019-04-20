@@ -7,7 +7,7 @@
 
 ### 2.1. Title Format
 
-The format of the pull request `MUST` follow these rules:
+The title format of the pull request `MUST` follow these rules:
 
   >- Start with `Mod:` for formatting codes or adding comment.
   >- Start with `Fix:` for fixing bug.
