@@ -1,5 +1,5 @@
 >- 1 compatible with [dubbo v2.5.x](https://github.com/apache/incubator-dubbo/tree/2.5.x) based on [hessian2](https://github.com/dubbogo/hessian2) and [getty](https://github.com/alexstocks/getty);
->- 2 release version 1.0 based on the design in [dubbo-go-V2.6.x design](https://github.com/dubbo/dubbo-go/wiki/dubbo-go-V1.0-%E8%AE%BE%E8%AE%A1); _**We are working on this now.**_
+>- 2 release version v2.6.0 based on the design in [dubbo-go-V2.6.x design](https://github.com/dubbo/go-for-apache-dubbo/wiki/dubbo-go-V2.6-design); _**We are working on this now.**_
 >- 3 compatible with [dubbo v2.7.x](https://github.com/apache/incubator-dubbo/tree/2.7.1-release)  and not finished function in dubbo v2.6.x.
   * routing rule (dubbo v2.6.x)
   * monitoring (dubbo v2.6.x)
