@@ -8,7 +8,7 @@
 
      * zzq: log4go improvement, hessian2 method/struct tag;
 
-     * wg: getty;
+     * wg: getty: refactor designing to support epoll machanisim;
 
      * cch: hessian2 improvement;
 
@@ -16,15 +16,22 @@
 
      * hxm & fyq: rpc v2.6
 
-       Most of the development work has been completed, the latest code is in the develop branch. We are working on usability testing and pressure testing. 
+       Most of the development work has been completed, the latest code is in the develop branch. We are working on usability testing , pressure testing and performance optimization.
 
      * gxg & zhb: etcd v3 & k8s registry;
 
-     * zzq: log4go improvement, hessian2 method/struct tag;
+       Etcd impl 50% finished.
 
-     * wg: getty;
+     * zzq: log4go improvement, hessian2 method/struct tag;
+       
+       Working on.
+
+     * wg: getty: refactor designing to support epoll machanisim;
+       
+       Will complete the design next week. 
 
      * cch: hessian2 improvement;
+
 
 > In addition to this, there are some extended functional tasks, and hope someone can pick up these tasks:
 
