@@ -1,7 +1,7 @@
 ### 1. compatible with [dubbo v2.5.x](https://github.com/apache/incubator-dubbo/tree/2.5.x) based on [hessian2](https://github.com/dubbogo/hessian2) and [getty](https://github.com/alexstocks/getty);
 ### 2. release version v2.6.0 based on the design in [dubbo-go-V2.6.x design](https://github.com/dubbo/go-for-apache-dubbo/wiki/dubbo-go-V2.6-design); _**We are working on this now.**_
 
->- Update the latest progress: Most of the development work has been completed, the latest code is in the develop branch. We are working hard on usability testing and pressure testing. In addition to this, there are some extended functional tasks, and hope someone can pick up these tasks.
+>- Update the latest progress: Most of the development work has been completed, the latest code is in the [develop branch](https://github.com/dubbo/go-for-apache-dubbo/tree/develop). We are working hard on usability testing and pressure testing. In addition to this, there are some extended functional tasks, and hope someone can pick up these tasks.
 
   * cluster strategy : Failfast、Failsafe、Failback、Forking、Broadcast
 
