@@ -16,7 +16,15 @@
 
      * hxm & fyq: rpc v2.6
 
-       Most of the development work has been completed, the latest code is in the [develop branch](https://github.com/dubbo/go-for-apache-dubbo/tree/develop). We are working hard on usability testing and pressure testing. 
+       Most of the development work has been completed, the latest code is in the develop branch. We are working on usability testing and pressure testing. 
+
+     * gxg & zhb: etcd v3 & k8s registry;
+
+     * zzq: log4go improvement, hessian2 method/struct tag;
+
+     * wg: getty;
+
+     * cch: hessian2 improvement;
 
 > In addition to this, there are some extended functional tasks, and hope someone can pick up these tasks:
 
