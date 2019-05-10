@@ -2,10 +2,15 @@
 ### 2. release version v2.6.0 based on the design in [dubbo-go-V2.6.x design](https://github.com/dubbo/go-for-apache-dubbo/wiki/dubbo-go-V2.6-design); _**We are working on this now.**_
 > Task list:
   >> 1 hxm & fyq: rpc v2.6;
+
   >> 2 gxg & zhb: etcd v3 & k8s registry;
+
   >> 3 zzq: log4go improvement, hessian2 method/struct tag;
+
   >> 4 wg: getty;
+
   >> 5 cch: hessian2 improvement;
+
 > Update the latest progress: Most of the development work has been completed, the latest code is in the [develop branch](https://github.com/dubbo/go-for-apache-dubbo/tree/develop). We are working hard on usability testing and pressure testing. 
 
 > In addition to this, there are some extended functional tasks, and hope someone can pick up these tasks:
