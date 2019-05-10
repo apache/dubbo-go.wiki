@@ -5,7 +5,7 @@
 
 >- In addition to this, there are some extended functional tasks, and hope someone can pick up these tasks.
 
-   cluster strategy : Failfast、Failsafe、Failback、Forking、Broadcast
+  > cluster strategy : Failfast、Failsafe、Failback、Forking、Broadcast
 
   * load balance strategy: RoundRobin、LeastActive、ConsistentHash
 
