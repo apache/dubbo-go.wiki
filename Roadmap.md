@@ -41,7 +41,7 @@
 
      * standard filter in dubbo: TokenFilter、AccessLogFilter、CountFilter、ActiveLimitFilter、ExecuteLimitFilter
   
-     * registry impl: etcd & kubernetes(gxg & zhb) 、consul 
+     * registry impl: consul 
 
 #### 3. compatible with [dubbo v2.7.x](https://github.com/apache/incubator-dubbo/tree/2.7.1-release)  and not finished function in dubbo v2.6.x.
   * routing rule (dubbo v2.6.x)
