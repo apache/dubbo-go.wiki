@@ -10,21 +10,23 @@
   * load balance strategy: RoundRobin、LeastActive、ConsistentHash
 
   * standard filter in dubbo: TokenFilter、AccessLogFilter、CountFilter、ActiveLimitFilter、ExecuteLimitFilter
+  
+  * registry impl: etcd & kubernetes(gxg & zhb) 、consul 
 
-#### 3 compatible with [dubbo v2.7.x](https://github.com/apache/incubator-dubbo/tree/2.7.1-release)  and not finished function in dubbo v2.6.x.
+#### 3. compatible with [dubbo v2.7.x](https://github.com/apache/incubator-dubbo/tree/2.7.1-release)  and not finished function in dubbo v2.6.x.
   * routing rule (dubbo v2.6.x)
   * monitoring (dubbo v2.6.x)
   * metrics (dubbo v2.6.x)
   * system filters such as tpsLimiting (dubbo v2.6.x)
   * dynamic configuration (dubbo v2.7.x)
 
-#### 4 add support in dubbo ecos system based on extention module in dubbo-go, may be we can import some third party solution.
+#### 4. add support in dubbo ecos system based on extention module in dubbo-go, may be we can import some third party solution.
  
   * service degraded (dubbo ecos system)
   * tracing (dubbo ecos system)
 
-#### 5 dubbo-go mesh based on k8s and istio
-#### 6 Some Java service features such as  
+#### 5. dubbo-go mesh based on k8s and istio
+#### 6. Some Java service features such as  
    
   * Delayed service exposure
   * Generalization of reference
