@@ -1,17 +1,17 @@
 #### 1. compatible with [dubbo v2.5.x](https://github.com/apache/incubator-dubbo/tree/2.5.x) based on [hessian2](https://github.com/dubbogo/hessian2) and [getty](https://github.com/alexstocks/getty);
 ### 2. release version v2.6.0 based on the design in [dubbo-go-V2.6.x design](https://github.com/dubbo/go-for-apache-dubbo/wiki/dubbo-go-V2.6-design); _**We are working on this now.**_
 
->- Update the latest progress: Most of the development work has been completed, the latest code is in the [develop branch](https://github.com/dubbo/go-for-apache-dubbo/tree/develop). We are working hard on usability testing and pressure testing. 
+> Update the latest progress: Most of the development work has been completed, the latest code is in the [develop branch](https://github.com/dubbo/go-for-apache-dubbo/tree/develop). We are working hard on usability testing and pressure testing. 
 
->- In addition to this, there are some extended functional tasks, and hope someone can pick up these tasks:
+> In addition to this, there are some extended functional tasks, and hope someone can pick up these tasks:
 
-  >  cluster strategy : Failfast、Failsafe、Failback、Forking、Broadcast
+  >  * cluster strategy : Failfast、Failsafe、Failback、Forking、Broadcast
 
-  >  load balance strategy: RoundRobin、LeastActive、ConsistentHash
+  >  * load balance strategy: RoundRobin、LeastActive、ConsistentHash
 
-  >  standard filter in dubbo: TokenFilter、AccessLogFilter、CountFilter、ActiveLimitFilter、ExecuteLimitFilter
+  >  * standard filter in dubbo: TokenFilter、AccessLogFilter、CountFilter、ActiveLimitFilter、ExecuteLimitFilter
   
-  >  registry impl: etcd & kubernetes(gxg & zhb) 、consul 
+  >  * registry impl: etcd & kubernetes(gxg & zhb) 、consul 
 
 #### 3. compatible with [dubbo v2.7.x](https://github.com/apache/incubator-dubbo/tree/2.7.1-release)  and not finished function in dubbo v2.6.x.
   * routing rule (dubbo v2.6.x)
