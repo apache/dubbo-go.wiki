@@ -13,6 +13,7 @@
      * cch: hessian2 improvement;
 
 > Update the latest progress: 
+
      * Most of the development work has been completed, the latest code is in the [develop branch](https://github.com/dubbo/go-for-apache-dubbo/tree/develop). We are working hard on usability testing and pressure testing. 
 
 > In addition to this, there are some extended functional tasks, and hope someone can pick up these tasks:
