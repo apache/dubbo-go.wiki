@@ -15,7 +15,7 @@
 
 ## 版本
 
-> f273fd4b9d124acbf17eb9f286d4949008ba41ac
+> commit f273fd4b9d124acbf17eb9f286d4949008ba41ac
 
 ## 网络配置
 
@@ -26,6 +26,12 @@
 request_timeout : "3s"
 # connect timeout
 connect_timeout : "3s"
+```
+
+## 参数
+
+```
+[]interface{}{"A003"}
 ```
 
 ## 结果
