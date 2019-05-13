@@ -9,7 +9,7 @@
 
 ## 版本
 
-> f273fd4b9d124acbf17eb9f286d4949008ba41ac
+> commit f273fd4b9d124acbf17eb9f286d4949008ba41ac
 
 ## log level
 
@@ -65,6 +65,12 @@ session_number: 700
       wait_timeout: "1s"
       max_msg_len: 1024
       session_name: "server"
+```
+
+## 参数
+
+```
+[]interface{}{"A003"}
 ```
 
 ## 结果
