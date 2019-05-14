@@ -2,14 +2,16 @@
 
 ## 环境
 
-* OS: windows10子系统 Ubuntu 18.04.1 LTS
-* GOLANG: 1.12.4 linux/amd64
-* RAM: 16G
-* CPU: Intel® Core™ i5-6500 CPU @ 3.20GHz 3.19GHz
+* OS: CentOS Linux release 7.4.1708 (Core)
+* GOLANG: 1.12.5 linux/amd64
+* RAM: 24G
+* CPU: Intel(R) Xeon(R) CPU E5-2609 0 @ 2.40GHz
+* cpu cores: 4
+* zk、server、client在同个机器上
 
 ## 版本
 
-> commit f273fd4b9d124acbf17eb9f286d4949008ba41ac
+> commit 73becbbabc2a513cea44555171aaf404550de16e
 
 ## log level
 
@@ -22,7 +24,7 @@
 * client
 
 ```
-reconnect_interval: 0
+    reconnect_interval: 0
     connection_number: 2
     heartbeat_period: "5s"
     session_timeout: "20s"
@@ -41,14 +43,14 @@ reconnect_interval: 0
       tcp_read_timeout: "1s"
       tcp_write_timeout: "5s"
       wait_timeout: "1s"
-      max_msg_len: 1024
+      max_msg_len: 10240
       session_name: "client"
 ```
 
 * server
 
 ```
-session_number: 700
+    session_number: 700
     fail_fast_timeout: "5s"
     session_timeout: "20s"
     getty_session_param:
@@ -63,22 +65,19 @@ session_number: 700
       tcp_read_timeout: "1s"
       tcp_write_timeout: "5s"
       wait_timeout: "1s"
-      max_msg_len: 1024
+      max_msg_len: 10240
       session_name: "server"
-```
-
-## 参数
-
-```
-[]interface{}{"A003"}
 ```
 
 ## 结果
 
-|concurrency|total  |succ  |mean/ms|median|max/ms|min/ms|p99/ms|tps |reson|
-|-----------|-------|------|-------|------|------|------|------|----|-----|
-|10         |100    |100   |10     |3     |66    |0     |61    |915 |——   |
-|10         |1000   |1000  |6      |2     |63    |0     |56    |1459|——   |
-|10         |1w     |1w    |5      |2     |62    |0     |46    |1717|——   |
-|10         |10w    |10w   |6      |2     |185   |0     |69    |1537|——   |
-|100        |1w     |9997  |87     |58    |1147  |0     |793   |1018|timeout|
+|pkg size|concurrency|total  |succ  |mean/ms|median|max/ms|min/ms|p99/ms|tps |
+|--------|-----------|-------|------|-------|------|------|------|------|----|
+|4096    |10         |100    |100   |1      |1     |6     |0     |6     |4910|
+|4096    |10         |1000   |1000  |1      |1     |31    |0     |31    |5262|
+|4096    |10         |1w     |1w    |1      |1     |33    |0     |15    |6454|
+|4096    |10         |10w    |10w   |1      |1     |46    |0     |21    |6508|
+|4096    |10         |100w   |100w  |1      |1     |260   |0     |21    |6554|
+|4096    |100        |1w     |1w    |16     |14    |143   |0     |107   |5748|
+|4096    |100        |10w    |10w   |15     |13    |131   |0     |98    |6514|
+|4096    |100        |100w   |100w  |14     |13    |240   |0     |105   |6679|
