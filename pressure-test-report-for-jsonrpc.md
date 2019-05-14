@@ -6,7 +6,7 @@
 * GOLANG: 1.12.5 linux/amd64
 * RAM: 24G
 * CPU: Intel(R) Xeon(R) CPU E5-2609 0 @ 2.40GHz
-* cpu cores: 4
+* cpu cores: 4 * 8
 * zk、server、client在同个机器上
 
 ## log level
