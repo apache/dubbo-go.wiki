@@ -2,10 +2,12 @@
 
 ## 环境
 
-* OS: windows10子系统 Ubuntu 18.04.1 LTS
-* GOLANG: 1.12.4 linux/amd64
-* RAM: 16G
-* CPU: Intel® Core™ i5-6500 CPU @ 3.20GHz 3.19GHz
+* OS: CentOS Linux release 7.4.1708 (Core)
+* GOLANG: 1.12.5 linux/amd64
+* RAM: 24G
+* CPU: Intel(R) Xeon(R) CPU E5-2609 0 @ 2.40GHz
+* cpu cores: 4
+* zk、server、client在同个机器上
 
 ## log level
 
@@ -15,7 +17,7 @@
 
 ## 版本
 
-> commit f273fd4b9d124acbf17eb9f286d4949008ba41ac
+> commit 73becbbabc2a513cea44555171aaf404550de16e
 
 ## 网络配置
 
@@ -28,17 +30,11 @@ request_timeout : "3s"
 connect_timeout : "3s"
 ```
 
-## 参数
-
-```
-[]interface{}{"A003"}
-```
-
 ## 结果
 
-|concurrency|total  |succ  |mean/ms|median|max/ms|min/ms|p99/ms|tps |reson|
-|-----------|-------|------|-------|------|------|------|------|----|-----|
-|10         |100    |100   |10     |7     |44    |1     |44    |852 |——   |
-|10         |1000   |1000  |7      |5     |38    |1     |38    |1197|——   |
-|10         |1w     |1w    |8      |5     |85    |1     |51    |1228|——   |
-|100        |1w     |1w    |85     |56    |781   |1     |527   |1107|——   |
+|pkg size|concurrency|total  |succ  |mean/ms|median|max/ms|min/ms|p99/ms|tps |
+|--------|-----------|-------|------|-------|------|------|------|------|----|
+|4096    |10         |100    |100   |1      |1     |4     |0     |4     |4809|
+|4096    |10         |1000   |1000  |1      |1     |5     |0     |5     |5737|
+|4096    |10         |1w     |1w    |1      |1     |11    |0     |9     |5903|
+|4096    |100        |1w     |1w    |14     |7     |149   |0     |120   |6394|
