@@ -48,6 +48,7 @@
   * monitoring (dubbo v2.6.x)
   * metrics (dubbo v2.6.x)
   * system filters such as tpsLimiting (dubbo v2.6.x)
+  * generic reference & service (dubbo v2.6.x)
   * dynamic configuration (dubbo v2.7.x)
 
 #### 4. add support in dubbo ecos system based on extention module in dubbo-go, may be we can import some third party solution.
