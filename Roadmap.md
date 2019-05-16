@@ -35,20 +35,18 @@
 
 > In addition to this, there are some extended functional tasks, and hope someone can pick up these tasks:
 
-     * cluster strategy : Failfast、Failsafe、Failback、Forking、Broadcast
+     * cluster strategy : Failfast/Failsafe/Failback/Forking/Broadcast
 
-     * load balance strategy: RoundRobin、LeastActive、ConsistentHash
+     * load balance strategy: RoundRobin/LeastActive/ConsistentHash
 
-     * standard filter in dubbo: TokenFilter、AccessLogFilter、CountFilter、ActiveLimitFilter、ExecuteLimitFilter
+     * standard filter in dubbo: TokenFilter/AccessLogFilter/CountFilter/ActiveLimitFilter/ExecuteLimitFilter/GenericFilter
   
-     * registry impl: consul 
+     * registry impl: consul
 
 #### 3. compatible with [dubbo v2.7.x](https://github.com/apache/incubator-dubbo/tree/2.7.1-release)  and not finished function in dubbo v2.6.x.
   * routing rule (dubbo v2.6.x)
   * monitoring (dubbo v2.6.x)
   * metrics (dubbo v2.6.x)
-  * system filters such as tpsLimiting (dubbo v2.6.x)
-  * generic reference & service (dubbo v2.6.x)
   * dynamic configuration (dubbo v2.7.x)
 
 #### 4. add support in dubbo ecos system based on extention module in dubbo-go, may be we can import some third party solution.
