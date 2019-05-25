@@ -7,7 +7,7 @@
 ## 1.框架设计：
 
 遵循 dubbo 的分层框架设计，但具体每层的实现可能会不一致，可能是由于语言特性的差异，如 proxy 层；也有可能是由于历史版本已经实现功能而非重构必要，如 registry 层。但是每层的主要功能、开放给其他模块的方法不变。
-![框架设计](https://raw.githubusercontent.com/wiki/dubbo/dubbo-go/dubbo-go%E9%87%8D%E6%9E%84-%E6%A1%86%E6%9E%B6%E8%AE%BE%E8%AE%A1.jpg)
+![框架设计](https://raw.githubusercontent.com/wiki/dubbo/dubbo-go/dubbo-go%E4%BB%A3%E7%A0%81%E5%88%86%E5%B1%82%E8%AE%BE%E8%AE%A1.png)
 
 ## 2.各层说明：
 
