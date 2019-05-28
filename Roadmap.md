@@ -14,6 +14,7 @@ loadbalance: RoundRobin/LeastActive/ConsistentHash|诣极|doing
 filter : TokenFilter/AccessLogFilter/GenericFilter|舒铭|
 p2p without registry|hxm|doing
 getty network i/o performance optimization & dubbogo business gr pool|fyc|doing
+tps limit|zzq|
 routing rule||
 default monitor||
 
