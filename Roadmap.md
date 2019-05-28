@@ -17,11 +17,11 @@ getty network i/o performance optimization & dubbogo business gr pool|fyc|doing
 routing rule||
 default monitor||
 
-#### 3. compatible with [dubbo v2.7.x](https://github.com/apache/incubator-dubbo/tree/2.7.1-release)  and not finished function in dubbo v2.6.x.
+#### 3. compatible with [dubbo v2.7.x](https://github.com/apache/incubator-dubbo/tree/2.7.1-release) 
 
 _**Waiting for start.**_
 
-  * metrics (dubbo v2.6.x)
+  * metrics (waiting dubbo support)
   * dynamic configuration (dubbo v2.7.x)
 
 task|owner|status
