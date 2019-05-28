@@ -28,13 +28,19 @@ task|owner|status
 -------------|-------------|-------------
 routing rule||
 default monitor||
-trace(jeager impl)||
+metrics||
 dynamic configuration||
 
 #### 4. add support in dubbo ecos system based on extention module in dubbo-go, may be we can import some third party solution.
  
   * service degraded (dubbo ecos system)
   * tracing (dubbo ecos system)
+
+task|owner|status
+-------------|-------------|-------------
+service degraded||
+trace(jeager impl)||
+
 
 #### 5. dubbo-go mesh based on k8s and istio
 #### 6. Some Java service features such as  
