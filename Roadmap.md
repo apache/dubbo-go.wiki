@@ -46,5 +46,4 @@ trace(jeager impl)||
 #### 6. Some Java service features such as  
    
   * Delayed service exposure
-  * Generalization of reference
   * connection postpone
