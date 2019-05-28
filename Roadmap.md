@@ -4,11 +4,11 @@
 
 task|owner|status
 -------------|-------------|-------------
-v2.6.5.0 release task|hxm&fyc|down
+v2.6.5.0 release task|hxm&fyc|done
 k8s registry|zhb|doing
-log4go improvement, hessian2 method/struct tag|zzq|down
+log4go improvement, hessian2 method/struct tag|zzq|done
 getty:refactor designing to support epoll machanisim|wg|doing
-hessian2 improvement|cch|down
+hessian2 improvement|cch|done
 cluster strategy: Failfast/Failsafe/Failback|匠尘|doing
 loadbalance: RoundRobin/LeastActive/ConsistentHash|诣极|doing
 filter : TokenFilter/AccessLogFilter/GenericFilter|舒铭|
