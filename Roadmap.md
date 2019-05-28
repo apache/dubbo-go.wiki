@@ -16,7 +16,7 @@ p2p without registry|hxm|doing
 getty network i/o performance optimization & dubbogo business gr pool|fyc|doing
 tps limit|zzq|
 routing rule||
-default monitor||
+monitor(prometheus)|gxg|
 
 #### 3. compatible with [dubbo v2.7.x](https://github.com/apache/incubator-dubbo/tree/2.7.1-release) 
 
