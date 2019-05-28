@@ -14,20 +14,18 @@ loadbalance: RoundRobin/LeastActive/ConsistentHash|诣极|doing
 filter : TokenFilter/AccessLogFilter/GenericFilter|舒铭|
 p2p without registry|hxm|doing
 getty network i/o performance optimization & dubbogo business gr pool|fyc|doing
+routing rule||
+default monitor||
 
 #### 3. compatible with [dubbo v2.7.x](https://github.com/apache/incubator-dubbo/tree/2.7.1-release)  and not finished function in dubbo v2.6.x.
 
 _**Waiting for start.**_
 
-  * routing rule (dubbo v2.6.x)
-  * monitoring (dubbo v2.6.x)
   * metrics (dubbo v2.6.x)
   * dynamic configuration (dubbo v2.7.x)
 
 task|owner|status
 -------------|-------------|-------------
-routing rule||
-default monitor||
 metrics||
 dynamic configuration||
 
