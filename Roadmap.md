@@ -4,7 +4,7 @@
 
 task|owner|status
 -------------|-------------|-------------
-v2.6.5.0 release task|hxm&fyc|done
+v2.6.5.0 release main mission|hxm&fyc|done
 k8s registry|zhb|doing
 log4go improvement, hessian2 method/struct tag|zzq|done
 getty:refactor designing to support epoll machanisim|wg|doing
