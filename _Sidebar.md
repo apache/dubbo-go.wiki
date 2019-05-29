@@ -8,4 +8,4 @@
   * [dubbo](https://github.com/dubbo/go-for-apache-dubbo/wiki/Benchmark-test-of-dubbo)
   * [jsonrpc](https://github.com/dubbo/go-for-apache-dubbo/wiki/Benchmark-test-of-jsonrpc)
 * OpenSource
-  * [Dependency agreement](https://github.com/dubbo/go-for-apache-dubbo/wiki/notice-of-committing-codes)
+  * [dependency agreement](https://github.com/dubbo/go-for-apache-dubbo/wiki/%E4%BE%9D%E8%B5%96%E5%BA%93%E5%BC%80%E6%BA%90%E5%8D%8F%E8%AE%AE)
