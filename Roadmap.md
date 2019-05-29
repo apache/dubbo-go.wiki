@@ -1,5 +1,5 @@
 #### 1. compatible with [dubbo v2.5.x](https://github.com/apache/incubator-dubbo/tree/2.5.x) based on [hessian2](https://github.com/dubbogo/hessian2) and [getty](https://github.com/alexstocks/getty);
-### 2. release version v1.0.x based on the design in [dubbo-go-V1.0 design](https://github.com/dubbo/go-for-apache-dubbo/wiki/dubbo-go-V1.0-design),need to compatible with dubbo v2.6.x.  
+### 2. release version v1.0.x based on the design in [dubbo-go-V1.0 design](https://github.com/dubbo/go-for-apache-dubbo/wiki/dubbo-go-V1.0-design), compatible with dubbo v2.6.x.  
 
 _**We are working on this now.**_
 
