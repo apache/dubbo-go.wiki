@@ -123,6 +123,14 @@ func (User) JavaClassName string {
 hessian.RegisterPOJO(&User{})
 ```
 
+* `hessian:""` as tag of field unite field name of java and go, eg:
+
+```go
+type User struct {
+	A int `hessian:"b"` // name of A is b in the java, default a
+}
+```
+
 ### function
 
 * support these argslist in the `dubbo protocol`
