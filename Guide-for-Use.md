@@ -157,7 +157,7 @@ _ "github.com/dubbo/go-for-apache-dubbo/cluster/loadbalance"
 * other
 ```go
 _ "github.com/dubbo/go-for-apache-dubbo/protocol/dubbo" // when using dubbo protocol
-_ "github.com/dubbo/go-for-apache-dubbo/protocol/jsonrpc" // when using dubbo protocol
+_ "github.com/dubbo/go-for-apache-dubbo/protocol/jsonrpc" // when using jsonrpc 2.0 protocol
 _ "github.com/dubbo/go-for-apache-dubbo/registry/zookeeper" // when using zookeeper registry
 ```
 
