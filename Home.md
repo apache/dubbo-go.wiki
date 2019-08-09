@@ -1,4 +1,4 @@
-# Go for Apache Dubbo [中文](./README_CN.md) #
+# Apache Dubbo-Go [中文](./README_CN.md) #
 
 [![Build Status](https://travis-ci.com/dubbo/go-for-apache-dubbo.svg?branch=master)](https://travis-ci.com/dubbo/go-for-apache-dubbo)
 [![codecov](https://codecov.io/gh/dubbo/go-for-apache-dubbo/branch/master/graph/badge.svg)](https://codecov.io/gh/dubbo/go-for-apache-dubbo)
