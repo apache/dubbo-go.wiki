@@ -56,7 +56,7 @@ The subdirectory examples shows how to use dubbo-go. Please read the [examples/R
 
 ## Benchmark
 
-Benchmark project please refer to [go-for-apache-dubbo-benchmark](https://github.com/dubbogo/go-for-apache-dubbo-benchmark)
+Benchmark project please refer to [dubbo-go-benchmark](https://github.com/dubbogo/dubbo-go-benchmark)
 
 About dubbo-go benchmarking report, please refer to:
 
