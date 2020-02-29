@@ -22,3 +22,7 @@ The title format of the pull request `MUST` follow the following rules:
   >- Start with `Dep:` for adding depending libs.
   >- Start with `Rem:` for removing feature/struct/function/member/files.
 
+## 3. Go programming rules
+
+- 1 do not use a struct's outside its functions [#issue-101](https://github.com/apache/dubbo-go/issues/101);
+- 2 do not use a Mutex/RWMutex:Lock() before invoke Mutex/RWMutex:Unlock() [#issue-101](https://github.com/apache/dubbo-go/issues/101);

@@ -11,9 +11,9 @@
 
 ## log level
 
-* consumer: warm
+* consumer: warn
 
-* provider: warm
+* provider: warn
 
 ## 版本
 
