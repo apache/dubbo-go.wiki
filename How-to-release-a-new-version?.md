@@ -5,3 +5,4 @@
 * 5 Run all unit tests;
 * 6 Run all samples in apache/dubbo-samples/golang;
 * 7 Write "What's New" by releaser who should be an apache/dubbo-go committer;
+* 8 And then, u can release a new version refer to [如何完成一次Apache的版本发布](https://yq.aliyun.com/articles/635111);
