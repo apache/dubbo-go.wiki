@@ -1,0 +1,3248 @@
+{
+  "collected_at": "2026-09-20T02:52:43.075537+00:00",
+  "repositories": {
+    "dubbo-go.wiki": "ba45a827cde0d3b2d93febc63c32b540ee79b482",
+    "dubbo-go": "832124aaacf0283445d379e935ff5d73695fa84d",
+    "dubbo-website": "84b35ebdab20a54da2c740aa8428a375ff43b481"
+  },
+  "files": [
+    {
+      "repo": "dubbo-go.wiki",
+      "path": "Benchmark-test-of-dubbo.md",
+      "snapshot": "sources/dubbo-go.wiki/Benchmark-test-of-dubbo.md.txt",
+      "sha256": "f93b1d55cb2c723a6b160f363ad7d6e7406ece71b33d6cadd378d38428cdb282",
+      "size": 6730
+    },
+    {
+      "repo": "dubbo-go.wiki",
+      "path": "Benchmark-test-of-jsonrpc.md",
+      "snapshot": "sources/dubbo-go.wiki/Benchmark-test-of-jsonrpc.md.txt",
+      "sha256": "63d583488dda3a1fd0c7576e41a3108d9214e498c8ffbeeba9917138e27ebe5f",
+      "size": 2093
+    },
+    {
+      "repo": "dubbo-go.wiki",
+      "path": "Guide-for-Use.md",
+      "snapshot": "sources/dubbo-go.wiki/Guide-for-Use.md.txt",
+      "sha256": "e52186c16a0944b2ab12f3a3f2e19a6b42b333f8475ba5c80ae8d74d4ccf0bc2",
+      "size": 3768
+    },
+    {
+      "repo": "dubbo-go.wiki",
+      "path": "Home.md",
+      "snapshot": "sources/dubbo-go.wiki/Home.md.txt",
+      "sha256": "028648aab2695fb5e86e92c10626a90d31fc09bf4c22fb53f8a363202cb77bef",
+      "size": 3965
+    },
+    {
+      "repo": "dubbo-go.wiki",
+      "path": "How-to-release-a-new-version?.md",
+      "snapshot": "sources/dubbo-go.wiki/How-to-release-a-new-version%3F.md.txt",
+      "sha256": "c83e91f35459ee2975cacbc7476fd975d72ba9fbd1c17c125524defc8484fb65",
+      "size": 565
+    },
+    {
+      "repo": "dubbo-go.wiki",
+      "path": "Open-Source-Promotion-Plan-Summer-2021-Tasks.md",
+      "snapshot": "sources/dubbo-go.wiki/Open-Source-Promotion-Plan-Summer-2021-Tasks.md.txt",
+      "sha256": "bc19f34573b5df29ac2bb44a275a3689cc75a887ac6dbbea2f0bf810b6ebbf26",
+      "size": 492
+    },
+    {
+      "repo": "dubbo-go.wiki",
+      "path": "Roadmap-task-1-TODO-LIST.md",
+      "snapshot": "sources/dubbo-go.wiki/Roadmap-task-1-TODO-LIST.md.txt",
+      "sha256": "6ff294473ee0d67cdf1961ca0f61102d891b653a456e1084a13af3b635ecc83c",
+      "size": 258
+    },
+    {
+      "repo": "dubbo-go.wiki",
+      "path": "Roadmap.md",
+      "snapshot": "sources/dubbo-go.wiki/Roadmap.md.txt",
+      "sha256": "96caebef8130cfac9967c7615ddac1f296e49af379d68a66de7306b90600a3fd",
+      "size": 1800
+    },
+    {
+      "repo": "dubbo-go.wiki",
+      "path": "_Sidebar.md",
+      "snapshot": "sources/dubbo-go.wiki/_Sidebar.md.txt",
+      "sha256": "355be4b7cc67a047b340321986cc021786c1a0c7ce60b739da822eeb736378a7",
+      "size": 876
+    },
+    {
+      "repo": "dubbo-go.wiki",
+      "path": "arch.png",
+      "snapshot": "sources/dubbo-go.wiki/arch.png",
+      "sha256": "fd70c3f6821c92de2e4aebc3add0ec943b261784358ba955ee791495530fac1d",
+      "size": 48907
+    },
+    {
+      "repo": "dubbo-go.wiki",
+      "path": "dubbo-go-V1.0-design.md",
+      "snapshot": "sources/dubbo-go.wiki/dubbo-go-V1.0-design.md.txt",
+      "sha256": "3a84bd04e57c6a3d817b8b6ca74878133ce3f122251ce940d70b31a98738da04",
+      "size": 6326
+    },
+    {
+      "repo": "dubbo-go.wiki",
+      "path": "dubbo-go-arch.png",
+      "snapshot": "sources/dubbo-go.wiki/dubbo-go-arch.png",
+      "sha256": "28b475f95548b9ddff821545bbf53cf8dc42280444e60704b13300d75c06dbfb",
+      "size": 113541
+    },
+    {
+      "repo": "dubbo-go.wiki",
+      "path": "dubbo-go-arch.pptx",
+      "snapshot": "sources/dubbo-go.wiki/dubbo-go-arch.pptx",
+      "sha256": "cf8c41182ba2efbe9c547ae073e7c0b490648a93069b9cbe99592cd47a8e3971",
+      "size": 43365
+    },
+    {
+      "repo": "dubbo-go.wiki",
+      "path": "dubbo-go代码分层设计.png",
+      "snapshot": "sources/dubbo-go.wiki/dubbo-go代码分层设计.png",
+      "sha256": "66de37806fcae83afca0ba92929256636ce16055f821ceed1070f2d04dc3a70b",
+      "size": 72078
+    },
+    {
+      "repo": "dubbo-go.wiki",
+      "path": "notice-of-committing-codes.md",
+      "snapshot": "sources/dubbo-go.wiki/notice-of-committing-codes.md.txt",
+      "sha256": "1a7a2d5c46888c2fba313a51ba666df2b5a4e3cc7ddeb79b5e3107a2b3a17ce6",
+      "size": 1304
+    },
+    {
+      "repo": "dubbo-go.wiki",
+      "path": "依赖库开源协议.md",
+      "snapshot": "sources/dubbo-go.wiki/依赖库开源协议.md.txt",
+      "sha256": "eb2b21649fbfaaf0059a1f4f2b880221758a7e3f25784888802e65fd0aa34d35",
+      "size": 709
+    },
+    {
+      "repo": "dubbo-go",
+      "path": ".github/pull_request_template.md",
+      "snapshot": "sources/dubbo-go/.github/pull_request_template.md.txt",
+      "sha256": "5078197b6e6a916f6533286f4467072a2e5bf5527dcc4cfb50677d095c71d3c2",
+      "size": 269
+    },
+    {
+      "repo": "dubbo-go",
+      "path": "CHANGELOG.md",
+      "snapshot": "sources/dubbo-go/CHANGELOG.md.txt",
+      "sha256": "fa8786fbeb69b491d93f12c80d29e34ddfe964d123a5b66443774fe102e730d7",
+      "size": 78749
+    },
+    {
+      "repo": "dubbo-go",
+      "path": "CONTRIBUTING.md",
+      "snapshot": "sources/dubbo-go/CONTRIBUTING.md.txt",
+      "sha256": "6feb931a14f9cbf2fb1159dd087191188fced0d83dc52d3114fb738cc1679c26",
+      "size": 1936
+    },
+    {
+      "repo": "dubbo-go",
+      "path": "README.md",
+      "snapshot": "sources/dubbo-go/README.md.txt",
+      "sha256": "f15c80665aaa7e88f4c567a1f0e567f8a32ce4672eb7a2e42f3a31ed262750b3",
+      "size": 11457
+    },
+    {
+      "repo": "dubbo-go",
+      "path": "README_CN.md",
+      "snapshot": "sources/dubbo-go/README_CN.md.txt",
+      "sha256": "c2a718c8d87517c0c30aa18e657c6cf98c44612777ae15cb6c444cdb675a25c0",
+      "size": 10140
+    },
+    {
+      "repo": "dubbo-go",
+      "path": "filter/README.md",
+      "snapshot": "sources/dubbo-go/filter/README.md.txt",
+      "sha256": "5046a6eb5e3aefb5638ddb4d8addbf0454635dfcc6028f8cb0426a3757222019",
+      "size": 2713
+    },
+    {
+      "repo": "dubbo-go",
+      "path": "go.mod",
+      "snapshot": "sources/dubbo-go/go.mod",
+      "sha256": "ceafaf8df22f40647e43a208c5927b2ee9ea4a853cfc480f44d913bc359d7ca3",
+      "size": 6744
+    },
+    {
+      "repo": "dubbo-go",
+      "path": "protocol/grpc/internal/README.md",
+      "snapshot": "sources/dubbo-go/protocol/grpc/internal/README.md.txt",
+      "sha256": "bc54f9957cafd4e5bcaf141ec1df2f21443d2c482fd1784f424d8dac92d1e037",
+      "size": 350
+    },
+    {
+      "repo": "dubbo-go",
+      "path": "tools/benchmark/README.md",
+      "snapshot": "sources/dubbo-go/tools/benchmark/README.md.txt",
+      "sha256": "ba3bbe0f4da99e6bd66d4b12d984d45c33775925804582dde3dbefe44968a276",
+      "size": 8043
+    },
+    {
+      "repo": "dubbo-go",
+      "path": "tools/benchmark/README_CN.md",
+      "snapshot": "sources/dubbo-go/tools/benchmark/README_CN.md.txt",
+      "sha256": "b0e7c2869f6911f8c013db52e1866cd6aa3f1fe95c70bf8deb4d191bc8cea665",
+      "size": 7787
+    },
+    {
+      "repo": "dubbo-go",
+      "path": "tools/dubbo-go-schema/README.md",
+      "snapshot": "sources/dubbo-go/tools/dubbo-go-schema/README.md.txt",
+      "sha256": "e01fcb57a81305736b22d036ca4d9c8fda9a23c9a0dbe9bafa0dcdb9106b7928",
+      "size": 1933
+    },
+    {
+      "repo": "dubbo-go",
+      "path": "tools/dubbo-go-schema/README_CN.md",
+      "snapshot": "sources/dubbo-go/tools/dubbo-go-schema/README_CN.md.txt",
+      "sha256": "dc2b0e9925080c4d7e29e6f84655a62f71e48d170081034ddee7b21cc465cc14",
+      "size": 1870
+    },
+    {
+      "repo": "dubbo-go",
+      "path": "tools/dubbogo-cli/README.md",
+      "snapshot": "sources/dubbo-go/tools/dubbogo-cli/README.md.txt",
+      "sha256": "b5187dcf28476f833308395a46301630dd33a7f38458ee0d86203f899d2dfc22",
+      "size": 4123
+    },
+    {
+      "repo": "dubbo-go",
+      "path": "tools/dubbogo-cli/README_CN.md",
+      "snapshot": "sources/dubbo-go/tools/dubbogo-cli/README_CN.md.txt",
+      "sha256": "9234e082710835bb44263de52f3cb2450d56425a31ade912db6b083d0b9c4063",
+      "size": 4000
+    },
+    {
+      "repo": "dubbo-go",
+      "path": "tools/dubbogo-cli/cmd/testGenCode/template/newApp/go.mod",
+      "snapshot": "sources/dubbo-go/tools/dubbogo-cli/cmd/testGenCode/template/newApp/go.mod",
+      "sha256": "406e7e971b0423e7da98156022114f406253b54f7243e57d57ccab58b2e18e29",
+      "size": 115
+    },
+    {
+      "repo": "dubbo-go",
+      "path": "tools/dubbogo-cli/cmd/testGenCode/template/newDemo/go.mod",
+      "snapshot": "sources/dubbo-go/tools/dubbogo-cli/cmd/testGenCode/template/newDemo/go.mod",
+      "sha256": "91bacd88800230d177ab748b0980f6f84ce88758e0298e2fc62feb128b9dff89",
+      "size": 113
+    },
+    {
+      "repo": "dubbo-go",
+      "path": "tools/dubbogo-cli/go.mod",
+      "snapshot": "sources/dubbo-go/tools/dubbogo-cli/go.mod",
+      "sha256": "a94b28388ea1bfd03cdabce32e31b66deb8fff78d1dbd16c826fa94f72813ced",
+      "size": 2139
+    },
+    {
+      "repo": "dubbo-go",
+      "path": "tools/imports-formatter/README.md",
+      "snapshot": "sources/dubbo-go/tools/imports-formatter/README.md.txt",
+      "sha256": "2e810725ff42ab9d1f9bfd71f3a98c1431c50af4fa9e690035965a56a45e9198",
+      "size": 1404
+    },
+    {
+      "repo": "dubbo-go",
+      "path": "tools/imports-formatter/README_CN.md",
+      "snapshot": "sources/dubbo-go/tools/imports-formatter/README_CN.md.txt",
+      "sha256": "c8ce4d8d4392382cb4bb054531aa3b0f91ea0e4ae471d16dc56f0e88b4df0b19",
+      "size": 1335
+    },
+    {
+      "repo": "dubbo-go",
+      "path": "tools/imports-formatter/go.mod",
+      "snapshot": "sources/dubbo-go/tools/imports-formatter/go.mod",
+      "sha256": "ffe617c849d7a813831ee4cf54fe1b2b3ea771e903f4ca1eddd6b49368b5d81e",
+      "size": 156
+    },
+    {
+      "repo": "dubbo-go",
+      "path": "tools/protoc-gen-go-triple/README.md",
+      "snapshot": "sources/dubbo-go/tools/protoc-gen-go-triple/README.md.txt",
+      "sha256": "3d0d59a8d96da74d9e7acd11fba82eecb1ac29cfdf352a3ff079f7c1089edb25",
+      "size": 2239
+    },
+    {
+      "repo": "dubbo-go",
+      "path": "tools/protoc-gen-go-triple/README_CN.md",
+      "snapshot": "sources/dubbo-go/tools/protoc-gen-go-triple/README_CN.md.txt",
+      "sha256": "8cb85a1e1e1c69936ab17cd9cae9576c058d753e811f1e5533034836a17fcbfd",
+      "size": 2177
+    },
+    {
+      "repo": "dubbo-go",
+      "path": "tools/protoc-gen-go-triple/go.mod",
+      "snapshot": "sources/dubbo-go/tools/protoc-gen-go-triple/go.mod",
+      "sha256": "319026f29793e83c09fc8b49c50545e89df3a78b486128b45cff86c79b768db1",
+      "size": 117
+    },
+    {
+      "repo": "dubbo-go",
+      "path": "tools/protoc-gen-go-triple/test/correctly/multiple_services/go.mod",
+      "snapshot": "sources/dubbo-go/tools/protoc-gen-go-triple/test/correctly/multiple_services/go.mod",
+      "sha256": "4d20a932fbf567161aff4512f0df3b15945a829a41799ebaaf944120914fb73b",
+      "size": 33
+    },
+    {
+      "repo": "dubbo-go",
+      "path": "tools/protoc-gen-go-triple/test/correctly/one_service/go.mod",
+      "snapshot": "sources/dubbo-go/tools/protoc-gen-go-triple/test/correctly/one_service/go.mod",
+      "sha256": "860e515763435f6c61a51899da43b0e79fdbbfe40bd8d5e5e2ff0f7ea3e65dcd",
+      "size": 28
+    },
+    {
+      "repo": "dubbo-go",
+      "path": "tools/protoc-gen-triple-openapi/README.md",
+      "snapshot": "sources/dubbo-go/tools/protoc-gen-triple-openapi/README.md.txt",
+      "sha256": "630e4be1fcd27e63951945bb1772d3e4ca3ccacc4f37854678c6e0ab7d832830",
+      "size": 1376
+    },
+    {
+      "repo": "dubbo-go",
+      "path": "tools/protoc-gen-triple-openapi/README_CN.md",
+      "snapshot": "sources/dubbo-go/tools/protoc-gen-triple-openapi/README_CN.md.txt",
+      "sha256": "9c5080bbf139895ed98c10df4b7e67b2440e78e53f494252c4b4580e20b1071a",
+      "size": 1360
+    },
+    {
+      "repo": "dubbo-go",
+      "path": "tools/protoc-gen-triple-openapi/go.mod",
+      "snapshot": "sources/dubbo-go/tools/protoc-gen-triple-openapi/go.mod",
+      "sha256": "384b81a2bfd2ffcc07e1c89e4dcfcf0aff6a5fccbd8017bf5637695e30faac09",
+      "size": 606
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/blog/news/dubbo-10years.md",
+      "snapshot": "sources/dubbo-website/content/en/blog/news/dubbo-10years.md.txt",
+      "sha256": "9dd60d87c9e6cbc3dd94037398d521d7e616329ba218ae00bf04112e39c2a969",
+      "size": 20195
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/blog/news/dubbo-history-gochina.md",
+      "snapshot": "sources/dubbo-website/content/en/blog/news/dubbo-history-gochina.md.txt",
+      "sha256": "b363201555caa22cbb64ebfe440f20d6cdb5609cf2163cf724a59095feab3872",
+      "size": 25164
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/blog/news/meet-dubbo.md",
+      "snapshot": "sources/dubbo-website/content/en/blog/news/meet-dubbo.md.txt",
+      "sha256": "49229dc6591f9927e117cae2a80a2b08c0a2b78bb92335816f917892f1f4825b",
+      "size": 6392
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/blog/news/openatom-opensopurce-competition-2024.md",
+      "snapshot": "sources/dubbo-website/content/en/blog/news/openatom-opensopurce-competition-2024.md.txt",
+      "sha256": "1215829bd8f04f6a33c66eb411e1100475f32fcb4d0528e525a874029c67a06b",
+      "size": 16596
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/blog/news/ospp-2023-announcement.md",
+      "snapshot": "sources/dubbo-website/content/en/blog/news/ospp-2023-announcement.md.txt",
+      "sha256": "56b819e8f5b5699c6d4c1df402e1d42ea3f80135606517a6cc959c2081e394d7",
+      "size": 7437
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/blog/news/releases/2.7.5.md",
+      "snapshot": "sources/dubbo-website/content/en/blog/news/releases/2.7.5.md.txt",
+      "sha256": "9e816d01de773a969c91cd1206926ca2fd8c7b926365c70b654a117b1dfdc6f9",
+      "size": 19637
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/blog/news/releases/dubbo-go-1.4.md",
+      "snapshot": "sources/dubbo-website/content/en/blog/news/releases/dubbo-go-1.4.md.txt",
+      "sha256": "78eaa8690532140d57f9e5ff025dec53b02241d6d15c843d8c746c7dd39ea0ac",
+      "size": 14252
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/blog/news/releases/dubbo-go-1.5.md",
+      "snapshot": "sources/dubbo-website/content/en/blog/news/releases/dubbo-go-1.5.md.txt",
+      "sha256": "c9237ec64ec6b748ea1ff264a409ebb558b20195a64101f66469c4ebc9f7b6e0",
+      "size": 10312
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/blog/news/releases/dubbo-go-hessian2-1.6.md",
+      "snapshot": "sources/dubbo-website/content/en/blog/news/releases/dubbo-go-hessian2-1.6.md.txt",
+      "sha256": "1a9092d1b9ce9fc6866195cb4498e4d85197f8276f55aed9657d612257eabe70",
+      "size": 4539
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/blog/nodejs/first-nodejs-release-announcement.md",
+      "snapshot": "sources/dubbo-website/content/en/blog/nodejs/first-nodejs-release-announcement.md.txt",
+      "sha256": "3206f9378bd4b7ec616e724aefcf1cd8eb5857c0f8d84fa0ad32cb529a99b1f4",
+      "size": 7837
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/blog/rust/first-release.md",
+      "snapshot": "sources/dubbo-website/content/en/blog/rust/first-release.md.txt",
+      "sha256": "d92ea2abb7ac24636763f76f34957d15f91703bfdae6de55fc757db4fc926476",
+      "size": 11447
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/blog/users/zhengcaiyun.md",
+      "snapshot": "sources/dubbo-website/content/en/blog/users/zhengcaiyun.md.txt",
+      "sha256": "6ab9e3a80f247a984f4744912bcbb336b73eb8c06f7fba449b3d977ae7bc27cc",
+      "size": 23851
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/contact/books/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/contact/books/_index.md.txt",
+      "sha256": "be557d294f63c90465c5a44e2abeb6aa4bcf16f655db0d44cccece922f0f7d5a",
+      "size": 2237
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/latest/community/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/latest/community/_index.md.txt",
+      "sha256": "4539201b5bdb2ddea7895a8fdc4617973775f7e31b376feb1abdc1fb88eefd60",
+      "size": 6911
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/latest/facade-docs/how/quick-start.md",
+      "snapshot": "sources/dubbo-website/content/en/latest/facade-docs/how/quick-start.md.txt",
+      "sha256": "b580e5584b68a3f9bdc7364a6bdd3fbac9d48be9ddef5bebb8396791313dc8dc",
+      "size": 1016
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/latest/golang-sdk/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/latest/golang-sdk/_index.md.txt",
+      "sha256": "6e370240c3a47a4ef51ed832a1b92150f575679f7c935b855e1d746b5ec018a2",
+      "size": 76
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/_index.md.txt",
+      "sha256": "716001f78ed43a49aaa667ac7dce21c5dfc722a642d55160e756836eea7dcbd6",
+      "size": 3078
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/_index.md.txt",
+      "sha256": "20b20e347a4a796cece708069188071ebc9657cfd286b27072b16667e85080e8",
+      "size": 172
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/introduction.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/introduction.md.txt",
+      "sha256": "acc2350fe6c4235a4ecd5bac046395adf446c97c98a6cfe660605e4ffe5306c8",
+      "size": 7845
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/quickstart/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/quickstart/_index.md.txt",
+      "sha256": "1ef0b010e071dc81d4fb448e0fe1a31919229a1b812c9c10050b27fe8cf9b3c2",
+      "size": 259
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/quickstart/microservices.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/quickstart/microservices.md.txt",
+      "sha256": "58086c6ed8cb1b686d6dca9d65db83159c860d746bad2f421475e387c726550d",
+      "size": 7007
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/quickstart/rpc.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/quickstart/rpc.md.txt",
+      "sha256": "2729f8e6586dcc76febdca830c4a6f923d0c137e9e5312968ea7094c141d816b",
+      "size": 10017
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/refer/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/refer/_index.md.txt",
+      "sha256": "988b14bb6aba2b3e326a2c126a007871c0ab30b9e732894364f8e740e577abf7",
+      "size": 582
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/refer/ecology.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/refer/ecology.md.txt",
+      "sha256": "6ab8694b717bc0b465b4adda042eedd3601ebc483efc9453db1d8ff0231d1738",
+      "size": 3142
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/refer/generic.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/refer/generic.md.txt",
+      "sha256": "c08a075d0a0164c103033aff805b55fb2a7724a3f90bcee54b5b51b412cc95ec",
+      "size": 3598
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/refer/nacos.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/refer/nacos.md.txt",
+      "sha256": "3941c98823bacd6bf952e5c570b82cfa72a82a0482b57b7899a5cdc432d8a3dc",
+      "size": 3610
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/sourcecode/3.0_feature.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/sourcecode/3.0_feature.md.txt",
+      "sha256": "69d3338bdeb4d81ebe34d99ae6f8440b12012708118817e77d0b38db59429619",
+      "size": 4293
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/sourcecode/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/sourcecode/_index.md.txt",
+      "sha256": "a564443817d47053931cf2bba88437be7fb1a39673c79cdfd102f07af38d9daa",
+      "size": 732
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/sourcecode/aop_and_extension.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/sourcecode/aop_and_extension.md.txt",
+      "sha256": "ee36c4f5ba444182387f2c28792cdb7cf1eef334d20b1323c8594da3e6b6894c",
+      "size": 4318
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/sourcecode/app_and_interface.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/sourcecode/app_and_interface.md.txt",
+      "sha256": "be9ba4819a347401f5890fbeb9c53d7834679b9fae2dc26fb7f77d6ef68670a4",
+      "size": 4227
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/sourcecode/architecture.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/sourcecode/architecture.md.txt",
+      "sha256": "bc700d4cdfef516ad5bacda69077f72fb328273d824ee56e05ee862ef13c57c8",
+      "size": 4322
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/sourcecode/generic-2.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/sourcecode/generic-2.md.txt",
+      "sha256": "f9314a3d9406597b34f77309f1648afdf5193305f8f739e95eb37f40c5b18f24",
+      "size": 1029
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/sourcecode/generic.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/sourcecode/generic.md.txt",
+      "sha256": "3875e08f499e855c49cc1ae01eb309e7f15d4831f3196c6fb6ef230dbd8c3202",
+      "size": 3074
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/sourcecode/protocol.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/sourcecode/protocol.md.txt",
+      "sha256": "a3c1117722647bdaed7c42b9698820c352213c950506bb44b8b3bcf7866afc28",
+      "size": 3819
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/sourcecode/registry.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/sourcecode/registry.md.txt",
+      "sha256": "0ebe9497d7077ee95012369c05f415b39bd2fb6c57605e721c1389ecbb1ddd05",
+      "size": 4225
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tools/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tools/_index.md.txt",
+      "sha256": "e854123354893681d4521e83cdf4ed27116c1bd863f6717c5a0dc57b6c41df9e",
+      "size": 232
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tools/dubbogo-cli.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tools/dubbogo-cli.md.txt",
+      "sha256": "90143a9234bbe1107986ee94ff7af903b8d2a370f8101a2587da07dbf4175348",
+      "size": 12817
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/_index.md.txt",
+      "sha256": "c47a34ca228e1df98792086a19d57bbc2f2739376a10814146f8b80d54d66a4c",
+      "size": 259
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/configuration/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/configuration/_index.md.txt",
+      "sha256": "b422b934e1145d43a77d26885a091148f23b532fcbab5ceab8784649b472bc25",
+      "size": 5080
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/configuration/file.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/configuration/file.md.txt",
+      "sha256": "449a53e50edec1d540bfec296310ad3316670d836161407807c2cf630bef6f34",
+      "size": 5908
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/configuration/remote.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/configuration/remote.md.txt",
+      "sha256": "160095cff09eba929ba700976bb0bb19eb905d2fb6656ee67df34e492ea6b28b",
+      "size": 2455
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/deployment/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/deployment/_index.md.txt",
+      "sha256": "7ccf606aa645db76801f4214c2bf47e91da4b7b9b03b74ebd3bbb9700c777c64",
+      "size": 420
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/deployment/deploy.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/deployment/deploy.md.txt",
+      "sha256": "2ed070552044d638717abf9fe8f203061a0f9dd0d5fd6453fc0a10d271df9eeb",
+      "size": 13620
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/deployment/graceful_shutdown.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/deployment/graceful_shutdown.md.txt",
+      "sha256": "d9d20e5a2514f1aa85a44ed731483f17e1359148a6a397f4db7d5ad4bff83cbe",
+      "size": 15485
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/deployment/istio.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/deployment/istio.md.txt",
+      "sha256": "ec5255f67813c2d017b920a509469ee179327332f5dc8fad5705c8b39a3f9009",
+      "size": 1180
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/deployment/proxyless_service_mesh.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/deployment/proxyless_service_mesh.md.txt",
+      "sha256": "d849485e8672e6c7731958e092ee2851ccb3f371ed482d6697618f3a2c584b29",
+      "size": 8789
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/deployment/traffic_management.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/deployment/traffic_management.md.txt",
+      "sha256": "61c270d710c78739476de40173f3f3302a95665e0045d5c51121349be560ce7b",
+      "size": 15453
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/gateway/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/gateway/_index.md.txt",
+      "sha256": "047fee5ad8290851f5610d925142f0aef299d23ae16345dadb96185de0dc6a16",
+      "size": 240
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/gateway/http_triple.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/gateway/http_triple.md.txt",
+      "sha256": "2ef16bc82592aaae97ce559d2860e3dd2f045d96b9fb94aaab286026f3e20f31",
+      "size": 3048
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/gateway/pixiu-nacos-triple.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/gateway/pixiu-nacos-triple.md.txt",
+      "sha256": "8bd469efeb9982653591c26ef21dac9a50c6cbac797b036fe27cf304cbb8e037",
+      "size": 2974
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/interoperability/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/interoperability/_index.md.txt",
+      "sha256": "dbc988583aa25586312ad2c6a2223ae06c8c040cca82d0748d5782b990b0941a",
+      "size": 131
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/interoperability/dubbo-java/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/interoperability/dubbo-java/_index.md.txt",
+      "sha256": "d8528679d1f63af66591af7fef0635cebcf3b220686cc553e69d43a137194e2e",
+      "size": 465
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/interoperability/dubbo-java/call_java_protocol_dubbo_non_protobuf.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/interoperability/dubbo-java/call_java_protocol_dubbo_non_protobuf.md.txt",
+      "sha256": "896d6b0016b4e9ace8e1edc4560e1900e5a67888c8d4801b6679aec4cd217873",
+      "size": 3287
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/interoperability/dubbo-java/call_java_protocol_triple_protobuf.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/interoperability/dubbo-java/call_java_protocol_triple_protobuf.md.txt",
+      "sha256": "acf26f1fc5ad6b8acb52d64601b1cb7ee0e6ecd2c9d6cbe235a33d1b866d3cba",
+      "size": 3284
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/interoperability/dubbo-java/service-discovery.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/interoperability/dubbo-java/service-discovery.md.txt",
+      "sha256": "7d13b4d22c28fcae893856e22bcee737e95269f4ed42200202cd70fe690e972e",
+      "size": 2171
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/interoperability/grpc/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/interoperability/grpc/_index.md.txt",
+      "sha256": "013f31aa4a31de937110ddcac3d38516c305d8ff2d8572d8dd33d22e7954272f",
+      "size": 414
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/interoperability/grpc/call_grpc.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/interoperability/grpc/call_grpc.md.txt",
+      "sha256": "669b37608f14a9eecbc1723240977edf55eb7a14871a53368c665b90fff92f71",
+      "size": 5686
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/load-balance/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/load-balance/_index.md.txt",
+      "sha256": "65f30ee2aa3ddd2719b4f05c56bb99831543387e9d8ec8e8f660b81a9602930a",
+      "size": 148
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/load-balance/loadbalance.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/load-balance/loadbalance.md.txt",
+      "sha256": "72ab1a5ec4d343656559837edf55c7c9dfaf726257d7bc044b07f2c4a60f2617",
+      "size": 3063
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/observability/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/observability/_index.md.txt",
+      "sha256": "7cb82ece646c58d0c461df442a2212339cdbdad9167524f396fe02f5b2eac60f",
+      "size": 353
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/observability/logger.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/observability/logger.md.txt",
+      "sha256": "5a83cd646476ea5d40b1119cd5011ba0423c2b52d2896ad3534e606e4c0616ca",
+      "size": 3633
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/observability/probe.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/observability/probe.md.txt",
+      "sha256": "161f6eefe352c9582891a441caa8401ffb04601891227063e4971871975f16df",
+      "size": 12280
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/observability/rpc_metrics.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/observability/rpc_metrics.md.txt",
+      "sha256": "7236acbac27dd6d7d2d7aacc015c6f028e0f08a648cfcc56a9bc3440a6c63ce9",
+      "size": 10117
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/observability/tracing.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/observability/tracing.md.txt",
+      "sha256": "f9e4c5b4623228eae12a6fa6b3cb8102e775a186bdf40fcaaed6331757ec1e90",
+      "size": 12624
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/rpc/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/rpc/_index.md.txt",
+      "sha256": "fabd909015463ed2c5756436a40b2dde1cb4444bb2b23aebe9bc59b759f57e24",
+      "size": 368
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/rpc/attachments.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/rpc/attachments.md.txt",
+      "sha256": "3d98eef4d033253b8c73eecf707b43c3df010f7ff09dcc76ac897739f94d26df",
+      "size": 12210
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/rpc/error.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/rpc/error.md.txt",
+      "sha256": "fe6449ff52de1a841bf6bf8be5d7153a378b2f0539743f1ce6f471a4860c8eaa",
+      "size": 4778
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/rpc/filter.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/rpc/filter.md.txt",
+      "sha256": "2fd8ca7f51d1ca964296aeadd5fa00140eee86eecf0b8731f4376b51e3dfd414",
+      "size": 5283
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/rpc/healthcheck.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/rpc/healthcheck.md.txt",
+      "sha256": "79f9bd027af907c7626ce89389d994e4e19d5201acb5934b35aaf163ea88bf74",
+      "size": 3192
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/rpc/openapi.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/rpc/openapi.md.txt",
+      "sha256": "455e107aea0831b5bde7eac7e5bad3842f1684df3b321affa0843bae328d4d3b",
+      "size": 11987
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/rpc/protocol.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/rpc/protocol.md.txt",
+      "sha256": "f951f6fec08fb61589077805374b46441b75ddec54879b221374dd2b1deb9f00",
+      "size": 5428
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/rpc/retry.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/rpc/retry.md.txt",
+      "sha256": "44759c078a2dde5b6524b0e033661b276973391d2bb0c9021b7a992d8c74e60a",
+      "size": 4923
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/rpc/start-check.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/rpc/start-check.md.txt",
+      "sha256": "e18ff8ca6b3a8368ed09c8920b546bc69dd31c7913b636d663c675acd816c022",
+      "size": 1858
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/rpc/streaming.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/rpc/streaming.md.txt",
+      "sha256": "f33c2d1f049ee13d1b57952fa22d3c4148047fddf5354644bab3234ec16ac67e",
+      "size": 10224
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/rpc/timeout.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/rpc/timeout.md.txt",
+      "sha256": "81b639783c991fbb23e696b253a5896c8479ecdd5309ae54fe0d7158be00d723",
+      "size": 4185
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/service-discovery/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/service-discovery/_index.md.txt",
+      "sha256": "ef9d27af7df1ea71eeac63202d2c78eeb376101dcf6e1ef7caefab9a7be34bfd",
+      "size": 422
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/service-discovery/application-level-service-discovery.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/service-discovery/application-level-service-discovery.md.txt",
+      "sha256": "f5e66102d6277f2451560d9f9a7dfefc874e2f6021f261a762f886c46f15421c",
+      "size": 7368
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/service-discovery/multi_registry.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/service-discovery/multi_registry.md.txt",
+      "sha256": "11088e6e0e1ce3fed325f47638d9f15c0f2071c7942c6c4890345e42db56786b",
+      "size": 7449
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/service-discovery/nacos.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/service-discovery/nacos.md.txt",
+      "sha256": "6f671039ce15859cb0262d2b01a9fe22664c3354d92b8e476dffb5c7089e2944",
+      "size": 5122
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/service-discovery/zookeeper.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/service-discovery/zookeeper.md.txt",
+      "sha256": "62bbea8edba74d7458d5e479be3acb60cef3f57c8bbdb6f3a9b421761b17ded8",
+      "size": 5365
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/traffic/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/traffic/_index.md.txt",
+      "sha256": "fc757ef418dc0e3a502e95e7b34afb34056be19e5b89cf78fa084a061488731d",
+      "size": 351
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/traffic/affinity_router.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/traffic/affinity_router.md.txt",
+      "sha256": "a1626cf29c7eb9337c94802ecd9e3a291cb919065b3b44a9b67cc5869673f59b",
+      "size": 83
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/traffic/condition_router.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/traffic/condition_router.md.txt",
+      "sha256": "6be4302915028e98a2eacae9676e5948056867372231b7b4905fd9a7942fa079",
+      "size": 5846
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/traffic/script_router.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/traffic/script_router.md.txt",
+      "sha256": "d2d6da1d948a58428adbb8dd24412513700903e6f781980c7f013eea397daf66",
+      "size": 5158
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/traffic/sentinel.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/traffic/sentinel.md.txt",
+      "sha256": "5669c22f696b9c68c4f772f43519ce4e29aff3d1bd1de2cbe5ca6f53f563e4df",
+      "size": 1654
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/traffic/tag_router.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/traffic/tag_router.md.txt",
+      "sha256": "45db1a59f44dae3db19661bc437eb1483ff112ac150a45157737a0c4124dfbf1",
+      "size": 7635
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/transaction/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/transaction/_index.md.txt",
+      "sha256": "c551e7610f3397edfe13b66fad4b3569f2b1840659ae81691650b6dab6c164fe",
+      "size": 118
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/tutorial/transaction/seata.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/tutorial/transaction/seata.md.txt",
+      "sha256": "541b15a01dd8d5e6ee353c011b0bc5a0c5c8cd5945d37724e8d0f4947d83373c",
+      "size": 539
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/golang-sdk/versions.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/golang-sdk/versions.md.txt",
+      "sha256": "2eb70719d747c16eddc66aa7b3b631aff6f3b1bfc2a1b233785c54db397288be",
+      "size": 4624
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/mannual/java-sdk/tasks/protocols/triple/idl.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/mannual/java-sdk/tasks/protocols/triple/idl.md.txt",
+      "sha256": "c4917b56e64b1468d307a1dd5c2832bc6073e9c4aebd0f455ce472e3f75ca6ab",
+      "size": 10463
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/_index.md.txt",
+      "sha256": "a80789126b261b9cd6fab15d98b21c381975fcce1fbcfd709e3dc334574571ab",
+      "size": 296
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/ai/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/ai/_index.md.txt",
+      "sha256": "ff836a226ef428e38a9587921a6ed6822401df5b59371842b43d00787b296d4c",
+      "size": 263
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/ai/endpoint.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/ai/endpoint.md.txt",
+      "sha256": "71a4809d3b4bd883adda80df1bdb198abf604660a60b5b3650ee01e4e784ae68",
+      "size": 5521
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/ai/kvcache.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/ai/kvcache.md.txt",
+      "sha256": "a0be73aa253e5929cefdd0a7cda44ab195d417b03b4e3b2e12a316454ee8aef0",
+      "size": 6006
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/ai/mcp.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/ai/mcp.md.txt",
+      "sha256": "5ccfb931d6b6d159b5ce5bcd446397f1cc18988726f7d368e8b1bab0786731a5",
+      "size": 18964
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/ai/registry.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/ai/registry.md.txt",
+      "sha256": "6280cf057f3e75577b1082c5a25a9690189f3ade6ca5076ff1719ada551da6cc",
+      "size": 7839
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/common/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/common/_index.md.txt",
+      "sha256": "c4fa3a49e9fea69ca057a972dafb675231ad67a419de46bad2bdcdbe10d24dbc",
+      "size": 304
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/common/faq.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/common/faq.md.txt",
+      "sha256": "ccae2f1f3c3d0616ffe0b9c953183e7e4def3d34f26c115f2dc9eebe21720053",
+      "size": 461
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/deploy/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/deploy/_index.md.txt",
+      "sha256": "b7bf8148fefd05d4028ede56b5e22fbc2721de5801cbdd8df40212ab6ac4edfe",
+      "size": 713
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/_index.md.txt",
+      "sha256": "815dae93fb441dae87da6e47bd86addae3020af475347bf6854644dbf64bfc2a",
+      "size": 243
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/dev/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/dev/_index.md.txt",
+      "sha256": "b77878d8dab449b3a8b5506bfcb34e91df2017d582176e6de503cbacd9e33594",
+      "size": 258
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/dev/dubbo-pilot.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/dev/dubbo-pilot.md.txt",
+      "sha256": "6ca190a964600a674f95861c2c7da0546a35bcae16093ec3630f6fe59ca29783",
+      "size": 6542
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/dev/filter-extension.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/dev/filter-extension.md.txt",
+      "sha256": "beab47995d6d813ddf9fd453b5d85ebe12fbb779b36959fd38733e59b213e656",
+      "size": 3464
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/dev/filter.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/dev/filter.md.txt",
+      "sha256": "25a4fbb21693d61ee7e23f5783007028e39d170b18e47ca659e3da698b540fc5",
+      "size": 6135
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/dev/log.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/dev/log.md.txt",
+      "sha256": "ee2a108eccbf5458915b36bbbbf0b7dd8a2ec7bcdcb4663021e5f7647eb1fafa",
+      "size": 733
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/dev/trie.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/dev/trie.md.txt",
+      "sha256": "0e969696389d501fb3c7a8dbf943d4c4be63d2c8d5ac4dacc7dbfa1f2bd1e6cc",
+      "size": 15209
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/_index.md.txt",
+      "sha256": "d571f6b8cb4ed1197a42526a9fb9d440b55db47e6a516eae27c7c2410a9c15c9",
+      "size": 349
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/adapter/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/adapter/_index.md.txt",
+      "sha256": "a116ae02222bb6de74c9c33e0d1be322ee7ad6af88190b2c44c043a18f5eb191",
+      "size": 350
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/adapter/dubbo.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/adapter/dubbo.md.txt",
+      "sha256": "4abc854dda8778fe3f657ff4c7b709f18ed18725dfdb7b75047d2999ff5bb07a",
+      "size": 388
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/adapter/springcloud.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/adapter/springcloud.md.txt",
+      "sha256": "ebc51bb47cceb71f3f8780e8ddee29a767a201b9710d33d60a0530be47ea537a",
+      "size": 433
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/api.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/api.md.txt",
+      "sha256": "81cbd0cfd6f384909aa2b3ba12aec1eb62ceae8a47a4a30b8a9360de30b54389",
+      "size": 4131
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/appendix/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/appendix/_index.md.txt",
+      "sha256": "9d0027bc9dbb737585463396d41a83338e58d7dc64adc101ac610146fca3002b",
+      "size": 308
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/appendix/http-to-dubbo-default-stragety.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/appendix/http-to-dubbo-default-stragety.md.txt",
+      "sha256": "448962957f759a62a4dc5da4c3e3a6f406b388b00852c22b9202f10c8a5be2af",
+      "size": 3914
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/config.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/config.md.txt",
+      "sha256": "36410b0623cca9721b59c229a151cbf7e1a49778f4650c1d16dca4755301fe39",
+      "size": 4132
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/configurations.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/configurations.md.txt",
+      "sha256": "2a294cf69edc580e6cdd53cd325033d28dfbc523f819ca40d0e733733530b508",
+      "size": 6670
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/deployment.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/deployment.md.txt",
+      "sha256": "c9ae55082af0f83d935ece8f2aef1d339f395d8978d5e87029ba5af470b6e1bf",
+      "size": 2804
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/httpfilter/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/httpfilter/_index.md.txt",
+      "sha256": "c0d748ad71ebcb262b23a16cfa3f079eba9efad9a51b2fa25f1ec7b53b708eee",
+      "size": 321
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/httpfilter/dubbo.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/httpfilter/dubbo.md.txt",
+      "sha256": "5e2760b2137a33c9ce71701a9e31d9421f83b055a419933cfac16f0afdc9b251",
+      "size": 3225
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/httpfilter/hystrix.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/httpfilter/hystrix.md.txt",
+      "sha256": "b5843f7909d982c4aa6c68a345de2e88eb0f29701d42cf898bf20ae0d7ab2378",
+      "size": 474
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/httpfilter/metric.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/httpfilter/metric.md.txt",
+      "sha256": "c914bd7ebe32dc57ea0d2364399ce7f854d7191720a1c5602c0ae0f7cd41bc3b",
+      "size": 10154
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/httpfilter/opa.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/httpfilter/opa.md.txt",
+      "sha256": "637f620ca5bb10ce4d10005d33b23d2704fbe607b501980f28af575ee74b49b7",
+      "size": 4474
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/httpfilter/ratelimit.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/httpfilter/ratelimit.md.txt",
+      "sha256": "137515e555a995b125790de885f6ba5f3b01e74ed524ee5bb99aa6e4599dc77a",
+      "size": 398
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/httpfilter/saml.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/httpfilter/saml.md.txt",
+      "sha256": "6d210b8632579ea629bd3a26c805c231b471419467bad0c7a97f17b8e91813af",
+      "size": 4385
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/listener/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/listener/_index.md.txt",
+      "sha256": "7f644b3838e43aea07c628feda46fb8dbab59195b1f1ee167715378ac8d3b836",
+      "size": 306
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/listener/http.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/listener/http.md.txt",
+      "sha256": "466f7521c4a781351a04de6291a9387c55a7aabf1a91cf7f347d86f15f677d97",
+      "size": 1733
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/listener/http2.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/listener/http2.md.txt",
+      "sha256": "322cf1874dc6dd57d626d27f56f256f4586091161f69277237f1bfefe29e178e",
+      "size": 449
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/listener/tcp.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/listener/tcp.md.txt",
+      "sha256": "6dd1d708062aa632ebd4b714a742857330151e649b3a133b062138dca6d12d69",
+      "size": 427
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/listener/triple.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/listener/triple.md.txt",
+      "sha256": "a02841304283f95f59a4b4d93a8aa62fbabe9185ee461a6f57e8e1e7a9c69fc7",
+      "size": 451
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/networkfilter/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/networkfilter/_index.md.txt",
+      "sha256": "2f0cbbc67a02d0295138583230e0a66547878e43db75686abe6484b623d35961",
+      "size": 395
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/networkfilter/dubbo.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/networkfilter/dubbo.md.txt",
+      "sha256": "b2025a8487fde615267e80c23acd0c43689b9b7ed50e09806f697b5b3b908a47",
+      "size": 480
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/networkfilter/grpc-reflection.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/networkfilter/grpc-reflection.md.txt",
+      "sha256": "6472b8e7e67f844e79dc9b56464ee8062c2c4ab8195fd04ce134e5ad3ba42f28",
+      "size": 8221
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/networkfilter/grpc.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/networkfilter/grpc.md.txt",
+      "sha256": "0b17c7c07316f913972016cdfc9a58926edd95ca63d393c1a57705110b32746c",
+      "size": 2927
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/networkfilter/http.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/networkfilter/http.md.txt",
+      "sha256": "9e82b437e36e232124c0813aa727b44411a7e56c9c1a8e249d4e664659e64a99",
+      "size": 652
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/quality/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/quality/_index.md.txt",
+      "sha256": "eee37551342f115faff87b905e052021e7b07e75bf1d1b6440fd842f1d6f1384",
+      "size": 335
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/quality/performance.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/quality/performance.md.txt",
+      "sha256": "64430ae7db7be0014c0fcf01bd7a87ba0f55253245c4e43472209678eace0acc",
+      "size": 399
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/quality/stability.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/quality/stability.md.txt",
+      "sha256": "1ea63723daee029cf83903a0d7cdc4f8162103490da460ac11fbbc93e0a41f43",
+      "size": 392
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/quickstart.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/quickstart.md.txt",
+      "sha256": "b55a89972a4cf1fc3e90938a5e97e67b3bca638092699b8fdde4b1939eb08337",
+      "size": 5506
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/samples/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/samples/_index.md.txt",
+      "sha256": "0fae33e169792dda72208d8e0b1103a74ca7f67fd0ff03c9ded1226f5c232eeb",
+      "size": 332
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/samples/dubbo/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/samples/dubbo/_index.md.txt",
+      "sha256": "f03229ff15a60df8ac1a7a2b75051e2196ca76a4b77c931892553cd20a7ea25e",
+      "size": 334
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/samples/dubbo/dubbo-body(http).md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/samples/dubbo/dubbo-body(http).md.txt",
+      "sha256": "d17ce75f67c5bcdc09539e4d9a3eafb80f54d379f351787ab0f1310539aa8696",
+      "size": 1434
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/samples/dubbo/dubbo-body.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/samples/dubbo/dubbo-body.md.txt",
+      "sha256": "b206f1ca242611a56e16d956b4f5381dbd6059c8525cc6c7fda60f642c3390b6",
+      "size": 3211
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/samples/dubbo/dubbo-error.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/samples/dubbo/dubbo-error.md.txt",
+      "sha256": "a87fb36cddf72ee19b03d349213b05d702e2a990efd4ba1ec211c923dee041cb",
+      "size": 3062
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/samples/dubbo/dubbo-incomplete.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/samples/dubbo/dubbo-incomplete.md.txt",
+      "sha256": "f32a9d34618aff12dc732852676eda67f3cfee75abe163e4b4a05954aaee2fd3",
+      "size": 819
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/samples/dubbo/dubbo-mix.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/samples/dubbo/dubbo-mix.md.txt",
+      "sha256": "14dd371f8e7ed965fb7f7ef86d6867e49af065e60e554443a9b3eb97dc2765a5",
+      "size": 3017
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/samples/dubbo/dubbo-multi.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/samples/dubbo/dubbo-multi.md.txt",
+      "sha256": "e013eb0989771f765a5a9ba6734415a88dca38003fcd00f27be7b03603dd2af0",
+      "size": 5171
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/samples/dubbo/dubbo-query(http).md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/samples/dubbo/dubbo-query(http).md.txt",
+      "sha256": "846803d8b66d3ac1a90f1d38678cd346be6565f0117c3808556e73b660b8d3c3",
+      "size": 1381
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/samples/dubbo/dubbo-query.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/samples/dubbo/dubbo-query.md.txt",
+      "sha256": "cc0187b0e016d87c40b4d6b706e8c2f6e78b96c3095d11d22edccaa846eb40b1",
+      "size": 3022
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/samples/dubbo/dubbo-registry.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/samples/dubbo/dubbo-registry.md.txt",
+      "sha256": "bbcfb0220a85342b2ee2f990af378cf7b419edfeab40bafd21634993c6c0499c",
+      "size": 3023
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/samples/dubbo/dubbo-simple-run.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/samples/dubbo/dubbo-simple-run.md.txt",
+      "sha256": "47d2eec13e241c5b64d7aaf4ac3d3ca4664c736ffafed001be39f879200f1e12",
+      "size": 1364
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/samples/dubbo/dubbo-universality.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/samples/dubbo/dubbo-universality.md.txt",
+      "sha256": "2b1a993f49dc9ec5ec2bdec7bc561a552c395b7f405c2d91f5d0b47897fc7031",
+      "size": 4589
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/samples/dubbo/dubbo-uri.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/samples/dubbo/dubbo-uri.md.txt",
+      "sha256": "171ca08ce7a193695f3528671bfda0660b2230b0584773c6fc5db9ebe6f73c8f",
+      "size": 3223
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/samples/dubbo/dubbo.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/samples/dubbo/dubbo.md.txt",
+      "sha256": "3a0f3e3b83a2a6ab961b0bc6b0a6d4624a6420f579a73e53723cdecebfc85346",
+      "size": 1042
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/samples/dubbo/http-body.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/samples/dubbo/http-body.md.txt",
+      "sha256": "31acd46f719248e7f07a922db19b8b0ac5607dcab2e0a4a56c9b98a29519f61b",
+      "size": 1211
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/samples/dubbo/http-query.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/samples/dubbo/http-query.md.txt",
+      "sha256": "cea970c611b374aec75da948af0ef6a9f46f4d1253c519a69e6e9b43af75e723",
+      "size": 1379
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/samples/dubbo/http-uri.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/samples/dubbo/http-uri.md.txt",
+      "sha256": "2ecb081984ddc00902143a251d761ec2ffec2ba816173855c94a3d8edf71dca1",
+      "size": 3365
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/samples/http/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/samples/http/_index.md.txt",
+      "sha256": "7ee5321fe3e4e9600a7ba78735f20bddf1ae8d283c00b2031c91599f1715354c",
+      "size": 359
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/samples/http/grpc/http-grpc.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/samples/http/grpc/http-grpc.md.txt",
+      "sha256": "d5f8e357d43f27695dcec4ef0a26202e95c06fbec5413b31afeacf684260382d",
+      "size": 3028
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/samples/http/simple/http-http.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/samples/http/simple/http-http.md.txt",
+      "sha256": "eacfd48194096ecd935cbe7abefb78a404d75b14e72da6d1957f32ddce7cc28f",
+      "size": 2127
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/samples/http_proxy.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/samples/http_proxy.md.txt",
+      "sha256": "8a008f34e87b9eaee77e32ca67838a055f8ce63155c9df181ed5c1c1782b7a6b",
+      "size": 2377
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/samples/http_to_dubbo.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/samples/http_to_dubbo.md.txt",
+      "sha256": "afe807f58bfc55d7cfbe042a0efba5375a0247bd1625f47063573ace6f5b855f",
+      "size": 514
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/samples/https.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/samples/https.md.txt",
+      "sha256": "7fd4d6ee599d5a87951854243379acefc18f6cd4286416e9dbd36f3752cd08ed",
+      "size": 420
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/samples/mock.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/samples/mock.md.txt",
+      "sha256": "86b00d6c9bf2c8dd976f4dd2ca925d9cc68f342d1bdac007404643d339ed372a",
+      "size": 949
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/samples/others/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/samples/others/_index.md.txt",
+      "sha256": "f5d261b258f3ee638f4f703858f0e82ae3c377de595091636edde966b5333646",
+      "size": 345
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/samples/others/auth-filter.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/samples/others/auth-filter.md.txt",
+      "sha256": "d5765ce0fad4dff0ebbce51445e6cc13097044f411c4b0cb9dad56d3ec300a40",
+      "size": 3597
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/samples/others/fail-inject.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/samples/others/fail-inject.md.txt",
+      "sha256": "09fb9e3bf7f0df912a41a2e590f42dba23278eed949fcb2d3b38d540c231da7c",
+      "size": 2228
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/samples/others/jaeger.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/samples/others/jaeger.md.txt",
+      "sha256": "936a1327d7ed1c2bbf50d8af7132c08efa95dc4030115c4773da62d27090ae3a",
+      "size": 654
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/samples/others/prometheus.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/samples/others/prometheus.md.txt",
+      "sha256": "8b305addc0b55545eb4bf1b39222266ba4ce1fd361d817d350d8f4be6d57f95f",
+      "size": 4356
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/samples/springcloud/springcloud-springcloud.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/samples/springcloud/springcloud-springcloud.md.txt",
+      "sha256": "ae8e3ed39cfdeddaf85dc4f742f01a59d72f37a42f784e22bc1b45765d95950a",
+      "size": 1111
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/other/user/start.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/other/user/start.md.txt",
+      "sha256": "e474063f07e4c9eb5b08363d422da38c0fd63043dd657501e9e23919d1989b3d",
+      "size": 1498
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/overview/_index.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/overview/_index.md.txt",
+      "sha256": "028fa01c1c0e3c8ec589792e6d5fc0d93fd8b1e5e1eac8e0e7bf38f61578158b",
+      "size": 331
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/overview/faq.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/overview/faq.md.txt",
+      "sha256": "1d7f65ae2dfe0a10a7f510b3f2e7f0653659ea839fdaa7e018f5447281cfd1ba",
+      "size": 911
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/overview/terminology.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/overview/terminology.md.txt",
+      "sha256": "74ce32ae4089c6fd4d4dfb393cb1ff6743f71e4564520ae9d24eac27b6d4ece1",
+      "size": 1511
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/pixiu/overview/what-is-pixiu.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/pixiu/overview/what-is-pixiu.md.txt",
+      "sha256": "b25a23cb8de9f6daed53cf6ef3e6d6022879704c848d5c3b206622bca97e313c",
+      "size": 3296
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/reference/protocols/triple.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/reference/protocols/triple.md.txt",
+      "sha256": "f3d26d606979481226303cfa1ecb54aa769eb8c28b9134d3a0e2ef20284faeb6",
+      "size": 10919
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/en/overview/what/overview.md",
+      "snapshot": "sources/dubbo-website/content/en/overview/what/overview.md.txt",
+      "sha256": "2bdcdd138cfb90061ac74f0a43d17d62f6bac5a0bbecab7310e27c1017859bab",
+      "size": 10475
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/golang/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/golang/_index.md.txt",
+      "sha256": "9a3e305d0add92022bc5e8c10bdaf340feff9056ff920d32b1d4b463fb931e4d",
+      "size": 94
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/golang/dubbo-go-101.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/golang/dubbo-go-101.md.txt",
+      "sha256": "10039027976c44d9f0e5c7e9384d04cb81c632332d585d6157cdf5b8e3d5441f",
+      "size": 5601
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/golang/dubbo-go-app-registry.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/golang/dubbo-go-app-registry.md.txt",
+      "sha256": "9929ed162781a70be0c207378d05f03495f199c8b982795a457ac9c0cc346315",
+      "size": 7247
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/golang/dubbo-go-cloud-native.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/golang/dubbo-go-cloud-native.md.txt",
+      "sha256": "642133e7e4173f6db65b9bcc340483c40d98d356ae82d2c608ed658a4fb50f4d",
+      "size": 11824
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/golang/dubbo-go-codewalk-1.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/golang/dubbo-go-codewalk-1.md.txt",
+      "sha256": "5f8979edd6572c4f49cb5cddf6415b92c73db60bfed47ef2cdd9ddd701de78f6",
+      "size": 27146
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/golang/dubbo-go-codewalk-2.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/golang/dubbo-go-codewalk-2.md.txt",
+      "sha256": "95dc17ca51f18a2faff7af545f6c317d9b0fcfe3b306f7e366c83d28af0a020d",
+      "size": 22908
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/golang/dubbo-go-config-center.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/golang/dubbo-go-config-center.md.txt",
+      "sha256": "59a906fc2985ca67ac64864fa99739ec5231b97078554f3a70e1f6cd2bdcb3fe",
+      "size": 13333
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/golang/dubbo-go-first-glance.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/golang/dubbo-go-first-glance.md.txt",
+      "sha256": "70705b9a275ffbed976b9210a3c3f40be229bf313fa06b07a31ef369839d1827",
+      "size": 6772
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/golang/dubbo-go-getty.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/golang/dubbo-go-getty.md.txt",
+      "sha256": "14043df5cbaa402e7dd9464857f4ffa11a748e55d7c2581f07e20e8abed8a6d5",
+      "size": 16406
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/golang/dubbo-go-grpc.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/golang/dubbo-go-grpc.md.txt",
+      "sha256": "91e0b091207a62907619ee97c15d55fdc802578c9e3f69d48c808f35db445acc",
+      "size": 6544
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/golang/dubbo-go-hessian2-optimization.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/golang/dubbo-go-hessian2-optimization.md.txt",
+      "sha256": "0701617ce9677432873dd37e71b6fe30000ed6248a28cdf311c0f26d3362a103",
+      "size": 12543
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/golang/dubbo-go-history.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/golang/dubbo-go-history.md.txt",
+      "sha256": "69471701250fb16ce343ccf5107e4fc9535fce87cd4c48d718be00ad631ddeac",
+      "size": 13040
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/golang/dubbo-go-intro.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/golang/dubbo-go-intro.md.txt",
+      "sha256": "6625783b9141b2a18351922812324220402ada2107b1cf6a00bee0fb87d2dfc1",
+      "size": 12954
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/golang/dubbo-go-k8s.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/golang/dubbo-go-k8s.md.txt",
+      "sha256": "bfd5b8433abfad6df5eef30a1d27e763abd6ed5f254f099ed5dca242c13b819d",
+      "size": 7417
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/golang/dubbo-go-metrics.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/golang/dubbo-go-metrics.md.txt",
+      "sha256": "e06ad9a2433ed9fa1ab11c82ab2e6d0ee9c8ee191d0687b3f9b3b03884424159",
+      "size": 9219
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/golang/dubbo-go-moson-optimize.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/golang/dubbo-go-moson-optimize.md.txt",
+      "sha256": "443228b9dd999f88d5db3900b7eb5a0131b6332c5cd6e5900916ba5f40bbfa0c",
+      "size": 21870
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/golang/dubbo-go-nacos.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/golang/dubbo-go-nacos.md.txt",
+      "sha256": "a24a1b6db0b6557dfbd04f120faaaf9f596f5a64020cdf18e52d14670d0dcdb2",
+      "size": 8702
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/golang/dubbo-go-oneyear.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/golang/dubbo-go-oneyear.md.txt",
+      "sha256": "44737c7b3a2fa144525bf23ec457dbb1a89fdbdd3f450fc41cc6162e7ecd3698",
+      "size": 18700
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/golang/dubbo-go-quickstart.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/golang/dubbo-go-quickstart.md.txt",
+      "sha256": "48c29dd9cfa59b83e8596d3c86320c0979a6e75b6877cfda586cf36fa9ef7263",
+      "size": 9878
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/golang/dubbo-go-rest.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/golang/dubbo-go-rest.md.txt",
+      "sha256": "d19590fc101e4adfc9d7f9750ffa59e45e4029e309b45ff41412b081a14d8f48",
+      "size": 10188
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/golang/dubbo-go-router.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/golang/dubbo-go-router.md.txt",
+      "sha256": "f836434785e21d4beebe19e4c3d4f61ce8e9670986f107f5cf423597136dae41",
+      "size": 11332
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/golang/dubbo-go-seata.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/golang/dubbo-go-seata.md.txt",
+      "sha256": "0200202efa05a58f87266ad68d58a735a445169e47d7780816cb679c443572a2",
+      "size": 23377
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/golang/dubbo-go-sentinel.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/golang/dubbo-go-sentinel.md.txt",
+      "sha256": "6cc9e237fa6cacea7e11071a92182cc4b77d5ad7654c4c222039b75c4078824e",
+      "size": 6008
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/golang/dubbo-go-tps.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/golang/dubbo-go-tps.md.txt",
+      "sha256": "8a10edbbf31dd9b00acecf54e7a240666f546baf7c47e45183623a03762e3eef",
+      "size": 12685
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/golang/dubbo-go-trusted-call.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/golang/dubbo-go-trusted-call.md.txt",
+      "sha256": "947cabfba08a324d266d1445a9c3c1d4c218783598cf52b132e499b821b3e7fb",
+      "size": 8089
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/golang/dubbo-go-tuya.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/golang/dubbo-go-tuya.md.txt",
+      "sha256": "10f315d95c9ac8640ace7f861dbff7a6796c27dc9ff65b1029ebb02eff2e5f67",
+      "size": 14852
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/golang/dubbogo-from-scratch.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/golang/dubbogo-from-scratch.md.txt",
+      "sha256": "dec2c38e11c2d0709b888faaf05391463f6b163a6e7da5cd19455a1afad81b2d",
+      "size": 30677
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/news/dubbo-10years.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/news/dubbo-10years.md.txt",
+      "sha256": "df4e32bfa0b9617db7929dc74c81b77f0b08c7518b7a8705cfe8f84da9c49bee",
+      "size": 17001
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/news/dubbo-history-gochina.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/news/dubbo-history-gochina.md.txt",
+      "sha256": "0e10b2c394b07d63082167af13c5c16702b833bd87f396573d0e12a05256ef8a",
+      "size": 25086
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/news/openatom-opensopurce-competition-2024.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/news/openatom-opensopurce-competition-2024.md.txt",
+      "sha256": "73afb990c2ba91e432a1548fa3c6ceb4151137b18b313737432fd622987cdc57",
+      "size": 14239
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/news/ospp-2023-announcement.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/news/ospp-2023-announcement.md.txt",
+      "sha256": "0c5437fbbef902b130c731ef7918c2aea0be20b397a2ec172efc486776ce8e1a",
+      "size": 6891
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/news/releases/2.7.5.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/news/releases/2.7.5.md.txt",
+      "sha256": "ca903730ab878b720d5d44f91a4982474630a7c2e10a4151f9eb6f9f2da1302e",
+      "size": 16730
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/news/releases/dubbo-go-1.4.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/news/releases/dubbo-go-1.4.md.txt",
+      "sha256": "dae67df904146893f60cb3d27110391fc0364d6d965b79c72b666c46753d6315",
+      "size": 12494
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/news/releases/dubbo-go-1.5.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/news/releases/dubbo-go-1.5.md.txt",
+      "sha256": "2a73cd29c0cbabbb47881b7a80b2ab34e63d25b918b646c75e9c9e1536496c85",
+      "size": 8820
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/news/releases/dubbo-go-hessian2-1.6.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/news/releases/dubbo-go-hessian2-1.6.md.txt",
+      "sha256": "dc2a0ba70d6b9016dc187c412c87a9ba8e8f0a1d470fff18ae1dbc389edb12df",
+      "size": 4491
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/nodejs/first-nodejs-release-announcement.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/nodejs/first-nodejs-release-announcement.md.txt",
+      "sha256": "e306b11be87aaea2f0f2623704f79cc9bc292cd4675fe1810f3da106232d9f29",
+      "size": 7169
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/pixiu/dubbo-go-pixiu-animal.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/pixiu/dubbo-go-pixiu-animal.md.txt",
+      "sha256": "4d576ddbb4a58b6730f8ae7362f818b4c6990393953368a3a137cc68c672ddb0",
+      "size": 13749
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/rust/first-release.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/rust/first-release.md.txt",
+      "sha256": "f8a691867d7645baefac7c9ba7a4e02a2f75dcf5c840ffde51a7bed9ce8aa90b",
+      "size": 9496
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/blog/users/zhengcaiyun.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/blog/users/zhengcaiyun.md.txt",
+      "sha256": "3a85eed061b43af2172e250741f691943ddc9aa5bd2e5bebe8f3ec584dbedec1",
+      "size": 19436
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/contact/books/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/contact/books/_index.md.txt",
+      "sha256": "74811ac9c889056b64d1ee0496456318f7d02e9a1c2d7cc304d92c8384de0f5a",
+      "size": 2088
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/advanced/pb-generic-reference.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/advanced/pb-generic-reference.md.txt",
+      "sha256": "99041f877490b734bbd1a4220b9320ef7edfea73097710f47e7657fc895f43c5",
+      "size": 3909
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/_index.md.txt",
+      "sha256": "8726567b835f98dce28c1c770aa7944aac85ee581e176a64f090bdef4fd0c347",
+      "size": 342
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/dubbo-go-1.5/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/dubbo-go-1.5/_index.md.txt",
+      "sha256": "99c51a2f8f97052caae20bae92cfa26b0c20451adc75ecdd1649a9f6c9ba071e",
+      "size": 366
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/dubbo-go-1.5/configuration/client.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/dubbo-go-1.5/configuration/client.md.txt",
+      "sha256": "3cf1a501ad90b0f7c8abeb294fcd2c54599fc03ccc01191098f8907ca96f1800",
+      "size": 4993
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/dubbo-go-1.5/configuration/provider.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/dubbo-go-1.5/configuration/provider.md.txt",
+      "sha256": "85adb91760aa2a99b5e71a38578e08b6698b89750c72416759ef1d02ba3047f7",
+      "size": 4938
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/dubbo-go-1.5/quick-start.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/dubbo-go-1.5/quick-start.md.txt",
+      "sha256": "7e9fa1de06a7ac82c3d8824942f8f64f1145381db573f68192172f1dc70f2bf8",
+      "size": 6033
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/dubbo-go-3.0/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/dubbo-go-3.0/_index.md.txt",
+      "sha256": "f927e577ca272c974d03d50a3b73a2bf43edf587d9c1e3bbca1e1d2f832e1d80",
+      "size": 366
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/dubbo-go-3.0/concept/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/dubbo-go-3.0/concept/_index.md.txt",
+      "sha256": "200cac4eca2b6129681077ce0fc499cdd305e08052d2c873b49f2b5ec78d6bc9",
+      "size": 390
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/dubbo-go-3.0/concept/app_and_interface.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/dubbo-go-3.0/concept/app_and_interface.md.txt",
+      "sha256": "f9337c7f47d50da19feb0046012ea6c52abe0a34ea851b2a4e29b69a6f2c8b7a",
+      "size": 3164
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/dubbo-go-3.0/concept/configuration.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/dubbo-go-3.0/concept/configuration.md.txt",
+      "sha256": "1068760e2b0a7c8a611c4450501e4f803bda16791b0a0d0daace7861352c8628",
+      "size": 8482
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/dubbo-go-3.0/concept/protocol.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/dubbo-go-3.0/concept/protocol.md.txt",
+      "sha256": "3ce7a90e160411f65cdfdbb3fd913f226749c623ef4f127f17f5f02f1bd77c44",
+      "size": 4972
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/dubbo-go-3.0/concept/registry.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/dubbo-go-3.0/concept/registry.md.txt",
+      "sha256": "5f553d785549604f0dff1a4240d67acb08aeca1c9fa9bc506dea37f2199e3109",
+      "size": 6750
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/dubbo-go-3.0/developer/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/dubbo-go-3.0/developer/_index.md.txt",
+      "sha256": "118cf3c12a37f5f0da1b8b989847dc467864eb62b3a0857ac0e18f78eabbd278",
+      "size": 396
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/dubbo-go-3.0/developer/design.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/dubbo-go-3.0/developer/design.md.txt",
+      "sha256": "d63fe7ab550ee3405ad04d09610f01cebc39ad1fbf7d940a220c5eb25a854a3e",
+      "size": 575
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/dubbo-go-3.0/preface/3.0_feature.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/dubbo-go-3.0/preface/3.0_feature.md.txt",
+      "sha256": "ef706baf156339fc8058a83cd307a26b839c336823636efacd41849e2e54233c",
+      "size": 3183
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/dubbo-go-3.0/preface/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/dubbo-go-3.0/preface/_index.md.txt",
+      "sha256": "86eb704b6dbda1d38abc3dbf6b7739633fdb4e68aef0ccc2f20d320dacf6bace",
+      "size": 384
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/dubbo-go-3.0/preface/architecture.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/dubbo-go-3.0/preface/architecture.md.txt",
+      "sha256": "7b026d47bd37a812d36d7005576166043ddd136252de9f64729ce15d625d307b",
+      "size": 1214
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/dubbo-go-3.0/quickstart/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/dubbo-go-3.0/quickstart/_index.md.txt",
+      "sha256": "25e36e389b194c8f3488a845e1e555dd7d8f9f1604a9832e2fe165e1e6174afb",
+      "size": 388
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/dubbo-go-3.0/quickstart/quickstart_dubbo.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/dubbo-go-3.0/quickstart/quickstart_dubbo.md.txt",
+      "sha256": "23664ba0704a4e90c682677df787c35ddf004ed136a440db43bf266b28440272",
+      "size": 5655
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/dubbo-go-3.0/quickstart/quickstart_triple.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/dubbo-go-3.0/quickstart/quickstart_triple.md.txt",
+      "sha256": "65b5e1ef26f4d165180b753a09390ab2930d4ede12d61f9f36185d80fbf67701",
+      "size": 7968
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/dubbo-go-3.0/samples/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/dubbo-go-3.0/samples/_index.md.txt",
+      "sha256": "6983aa43f29163a17a33db8359ea2f53bfb692723d343ff2c7c09f0caa6126c2",
+      "size": 400
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/dubbo-go-3.0/samples/config-center-dynamic.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/dubbo-go-3.0/samples/config-center-dynamic.md.txt",
+      "sha256": "519a9d9fcf808746e41d376b63dfb6f1adaf03203b249fbf79bfd373b31035ae",
+      "size": 4824
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/dubbo-go-3.0/samples/custom-filter.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/dubbo-go-3.0/samples/custom-filter.md.txt",
+      "sha256": "344712bd2917140c06985f0806dd0e35b29c76271c9c9586ad9e46d34dcefca5",
+      "size": 3711
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/dubbo-go-3.0/samples/custom-logger.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/dubbo-go-3.0/samples/custom-logger.md.txt",
+      "sha256": "a392684c764b9343b73273c6819930cb31c914068e7b93d844ce37df199c3c6b",
+      "size": 2893
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/dubbo-go-3.0/samples/exception_response.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/dubbo-go-3.0/samples/exception_response.md.txt",
+      "sha256": "178948118627dfad16bf70d2ff25f731e25233cefcd72c06b71639bd7241959f",
+      "size": 3574
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/dubbo-go-3.0/samples/generic.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/dubbo-go-3.0/samples/generic.md.txt",
+      "sha256": "2d01c50c12d23f840d6cbce8fbf2f1d90185ff8ac1dc65d38c11c74d277b35e4",
+      "size": 2854
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/dubbo-go-3.0/samples/go_java_interactive.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/dubbo-go-3.0/samples/go_java_interactive.md.txt",
+      "sha256": "5785500813e7f9d56f08d6a45356cc2097cfd53ba354eb29fb7ba9ae9acfa16d",
+      "size": 22285
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/dubbo-go-3.0/samples/mesh_router.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/dubbo-go-3.0/samples/mesh_router.md.txt",
+      "sha256": "bc8600ff4a3797a073b6bc4929b87a72ba74a512ea65ceab20d8192108575f64",
+      "size": 4860
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/dubbo-go-3.0/samples/metrics.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/dubbo-go-3.0/samples/metrics.md.txt",
+      "sha256": "040d05ee8c99ccbaf9e7def070a5dc2e10bca525a3af74450f4fa7063f36f58b",
+      "size": 9454
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/dubbo-go-3.0/samples/registry.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/dubbo-go-3.0/samples/registry.md.txt",
+      "sha256": "5e287baca1666d37f26be9981162222c25571e55961f51d01d60851fd6ccdc80",
+      "size": 3666
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/dubbo-go-3.0/samples/samples_repo.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/dubbo-go-3.0/samples/samples_repo.md.txt",
+      "sha256": "d9ca529bcc9a1dcf8c5282dfced58675dde25167d8a80f427937c3ff491d0461",
+      "size": 7826
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/dubbo-go-3.0/samples/service-discovery.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/dubbo-go-3.0/samples/service-discovery.md.txt",
+      "sha256": "49c12d4b2afb0a93e3e070594ed9a334fe0edbe44528d026712eae1452246a12",
+      "size": 1949
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/dubbo-go-3.0/samples/start-check.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/dubbo-go-3.0/samples/start-check.md.txt",
+      "sha256": "f1e5a236d8bb96ea521755f79583a4963f61c1f24ad32715408941631996682d",
+      "size": 1281
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/go-specific.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/go-specific.md.txt",
+      "sha256": "2467f8dc3b6eb84c5a74a7c1b132261ec02b8063c87e07bd6a145068eb1c5c97",
+      "size": 383
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docs/languages/golang/quick-start.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docs/languages/golang/quick-start.md.txt",
+      "sha256": "d704999ca9314c76bd102cecf71461692739e92e0a30b22e892a28d1d7d9da56",
+      "size": 6195
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/docsv2.7/user/examples/pb-generic-reference.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/docsv2.7/user/examples/pb-generic-reference.md.txt",
+      "sha256": "cc7a644a3b29cfd8caf59dd6d03d3c9f29867ebf7e01201907a6c9edfc1a1214",
+      "size": 3768
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/github/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/github/_index.md.txt",
+      "sha256": "855980bbeecdf515fa061756e4f7a2381c79585c1601298b093332b48c4516d3",
+      "size": 10435
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/_index.md.txt",
+      "sha256": "bab9b73095a2bc32ea35863ca4628136fd4c05a4201cb8c194a61eeb1eb6de73",
+      "size": 2998
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/_index.md.txt",
+      "sha256": "1d1471ea06bbdd619ddfaabb3ff8d1b53debf44927cc8b0deea0a4d9aba3ffd2",
+      "size": 174
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/introduction.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/introduction.md.txt",
+      "sha256": "7e7cdbdc52c2f8c2f979447f7aec9aeab1b701b718c62ffbfbc38d438f31810a",
+      "size": 8283
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/quickstart/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/quickstart/_index.md.txt",
+      "sha256": "9606dc5bb57e360290756f85bccef817b0e2c15d043bd39e91168845f1716956",
+      "size": 267
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/quickstart/microservices.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/quickstart/microservices.md.txt",
+      "sha256": "487bd06f7d2b486d9fbaf222e521ee09f5de9e337680de965d6ba5902f2721a4",
+      "size": 6471
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/quickstart/rpc.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/quickstart/rpc.md.txt",
+      "sha256": "46afe81d3c9097d1abe1fcc2fca371675eb3ceca4f041a87bb631a0dcf213c93",
+      "size": 9451
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/refer/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/refer/_index.md.txt",
+      "sha256": "a680689f5ef9571d5a3a775fa258ce7d4521d12ab4cc699a3be703a558828eaf",
+      "size": 543
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/refer/ecology.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/refer/ecology.md.txt",
+      "sha256": "7be6cf4d57b4e903c4e1e16ef47b93017e29302549cf8bf962c5a6a6c54dc6e7",
+      "size": 2980
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/refer/generic.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/refer/generic.md.txt",
+      "sha256": "238f26f63eead4aa0aa22379e2a5feb10e7d9e12edf0d940400d8ba952510efc",
+      "size": 3502
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/refer/nacos.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/refer/nacos.md.txt",
+      "sha256": "78f54a058fa93eef864dc52a20f11098b946b9f59ed9746d817abfce037c5c66",
+      "size": 3489
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/sourcecode/3.0_feature.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/sourcecode/3.0_feature.md.txt",
+      "sha256": "89872cdbf7862e4174c3aa474c98db09daabf03206a80bf981b83a72d7c456fb",
+      "size": 3968
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/sourcecode/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/sourcecode/_index.md.txt",
+      "sha256": "c8e2c9c31d2a0196b42c1f9589047393db020185486ee9881d4b8c1852df0137",
+      "size": 699
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/sourcecode/aop_and_extension.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/sourcecode/aop_and_extension.md.txt",
+      "sha256": "02f9f17fbac43da3751730ae218fab4bfe5b269d1e32b5ffaebd1b66bf408a35",
+      "size": 4189
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/sourcecode/app_and_interface.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/sourcecode/app_and_interface.md.txt",
+      "sha256": "9d3c1a083fafe3b5916c5765f471219d2dda6c8eabd36e7e1b8619ec96dac513",
+      "size": 4155
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/sourcecode/architecture.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/sourcecode/architecture.md.txt",
+      "sha256": "dcdbae4a2eed6a7fbde97cfe902619c94cd2dd3fd3c9c3c53591bdcb2852a6b9",
+      "size": 4036
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/sourcecode/generic-2.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/sourcecode/generic-2.md.txt",
+      "sha256": "7e0ec671928f370126523a33bb938cff6bf61e6b5303d00fa96bd2a2d01b6124",
+      "size": 1068
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/sourcecode/generic.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/sourcecode/generic.md.txt",
+      "sha256": "5bf7c6b00fd8cb0d1e83a14b7a1943d6e0bdd2ce7db0af6dd47f3b685b04ec15",
+      "size": 3024
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/sourcecode/protocol.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/sourcecode/protocol.md.txt",
+      "sha256": "b97be5ce571d6a3d1b7d6c5d8148a1161cfd6ad94adc44fc12bc94d5782acf97",
+      "size": 3630
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/sourcecode/registry.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/sourcecode/registry.md.txt",
+      "sha256": "a2137312377ddaae51e6519b450722b9cfc8e1ed0c941719fdef653ee333f9d7",
+      "size": 3993
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tools/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tools/_index.md.txt",
+      "sha256": "5fe75be5c061edd82d5881f70cddcb1bd379af25f7519d1f23214a17aaf6acbe",
+      "size": 203
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tools/dubbogo-cli.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tools/dubbogo-cli.md.txt",
+      "sha256": "d725835d48bd3ca0baca44f69119d00483b4e1742be1f021316431b982341c91",
+      "size": 11684
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/_index.md.txt",
+      "sha256": "3c47dbceb254f6133e297b1b999aba263c4fdbb3db7a0bf2cff5594e7b62f48a",
+      "size": 258
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/configuration/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/configuration/_index.md.txt",
+      "sha256": "cb4c639f0268e5a3ade2998a7be2f3da93d565543a31c3d39d6f3804a66b38cc",
+      "size": 4703
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/configuration/file.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/configuration/file.md.txt",
+      "sha256": "eb110f0ebddf82c3cb548af1307a4ec3d27d4bb6436f8af8671774b84d6a0f4f",
+      "size": 5724
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/configuration/remote.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/configuration/remote.md.txt",
+      "sha256": "67183f5e6a8299fbb8a2024b9e089b67f2d2048c77334dd2c6970ef1c0ac6273",
+      "size": 2197
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/deployment/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/deployment/_index.md.txt",
+      "sha256": "efcf6856df1dc312d21da0d26b0b19549a8e63112e58f387958caf95b49679ec",
+      "size": 394
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/deployment/deploy.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/deployment/deploy.md.txt",
+      "sha256": "106f66169f68e7412f4154d258c1a824a80ea5f30b163bec7dee97090f326eba",
+      "size": 12758
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/deployment/graceful_shutdown.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/deployment/graceful_shutdown.md.txt",
+      "sha256": "edea48a224f0e27f20a84708cc3e8359a9d7a7785a330e1406342d3260f3bdec",
+      "size": 14154
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/deployment/istio.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/deployment/istio.md.txt",
+      "sha256": "e1d1bf6115ec886ea0eaea8e8713df2bfa93e0ba3e3878f43e945f570dc79b62",
+      "size": 1317
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/deployment/proxyless_service_mesh.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/deployment/proxyless_service_mesh.md.txt",
+      "sha256": "3e3da0adb8a0d23aefe7add53a1f014f47afba941f1c17e78d795ab45892c5f9",
+      "size": 7454
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/deployment/traffic_management.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/deployment/traffic_management.md.txt",
+      "sha256": "f83b08653d6c840b02740e2b2aa01f42cbc0040b5c6b63afba33961198cd54ba",
+      "size": 14676
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/gateway/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/gateway/_index.md.txt",
+      "sha256": "5bfbfaab45bf99a8c246411ff275603ffec2225c5a7d87c6f399d0ab63608e8c",
+      "size": 196
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/gateway/http_triple.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/gateway/http_triple.md.txt",
+      "sha256": "018988f78929350ae2afaa59ef4cd2f50f8f6f839f363e9ea34ac35ac1f40ab4",
+      "size": 2876
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/gateway/pixiu-nacos-triple.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/gateway/pixiu-nacos-triple.md.txt",
+      "sha256": "269b85486b75d852d4919ed174f09778943d3df2815f9fbfca4a78d546461ec7",
+      "size": 2785
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/interoperability/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/interoperability/_index.md.txt",
+      "sha256": "81a44e4c52a3d66b570fc122e6639637675c6de61def464e3a5848c41aa47469",
+      "size": 108
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/interoperability/dubbo-java/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/interoperability/dubbo-java/_index.md.txt",
+      "sha256": "ba6b0174486cef72744c740e4c3a091d60e7fa02ff6ded304232bf3c7dc1404b",
+      "size": 413
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/interoperability/dubbo-java/call_java_protocol_dubbo_non_protobuf.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/interoperability/dubbo-java/call_java_protocol_dubbo_non_protobuf.md.txt",
+      "sha256": "ffdf65ad69513694d3d364818b1fbea1e18378c0aef16376b0ef7f2babe5288a",
+      "size": 3010
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/interoperability/dubbo-java/call_java_protocol_triple_protobuf.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/interoperability/dubbo-java/call_java_protocol_triple_protobuf.md.txt",
+      "sha256": "2a6bfba8f5026341c511a9a06f552bdacc41e891c9269a2547fe215512f4a3ae",
+      "size": 3045
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/interoperability/dubbo-java/service-discovery.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/interoperability/dubbo-java/service-discovery.md.txt",
+      "sha256": "57ce1e289f08be48e1c9b916b578f27251291ff811564bef653d67df7e462591",
+      "size": 1913
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/interoperability/grpc/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/interoperability/grpc/_index.md.txt",
+      "sha256": "339538de8dc8ed923f64519af7ca8524294b16a743f9926bf5658f4c65764607",
+      "size": 370
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/interoperability/grpc/call_grpc.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/interoperability/grpc/call_grpc.md.txt",
+      "sha256": "3436f7f9e67407c4a30c783915b0aa045cb8e55b7a3cc43ec4b8ea4c147c1be5",
+      "size": 5526
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/load-balance/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/load-balance/_index.md.txt",
+      "sha256": "93bb56c7dc6e575ab29d805230131015ef3c6e7d4551aae892b2a504026b4dd6",
+      "size": 117
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/load-balance/loadbalance.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/load-balance/loadbalance.md.txt",
+      "sha256": "7c0ae684421af73311d97eeb06385f862abd9ef20eda10ab8ab3b29f52839f73",
+      "size": 2632
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/observability/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/observability/_index.md.txt",
+      "sha256": "904c555a0be7e70e4ec8e69189f42960bc667048f9e523d66947ce9167dd9ce8",
+      "size": 342
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/observability/logger.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/observability/logger.md.txt",
+      "sha256": "5324071edbdd6190ec1ac946a8f28cce0c9e765725077649f3bedcda486f0eb0",
+      "size": 3339
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/observability/probe.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/observability/probe.md.txt",
+      "sha256": "c0a6d19e5c9a6f2f05142004843ba0ea3d1a5440d4f933f3ff9090e454593e55",
+      "size": 11423
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/observability/rpc_metrics.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/observability/rpc_metrics.md.txt",
+      "sha256": "ff8032554326d31fd0c5009151657a1023f56edcf58fca454f3b0e5ef3102f50",
+      "size": 9971
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/observability/tracing.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/observability/tracing.md.txt",
+      "sha256": "b4370b7628a356a0d104fe6d967ad952742dc185f409e83a20959df03ec1648f",
+      "size": 12039
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/rpc/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/rpc/_index.md.txt",
+      "sha256": "07a40954b1405861421d2b3dfb02316853adea7e8c840d962bbca97578ab1dd3",
+      "size": 317
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/rpc/attachments.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/rpc/attachments.md.txt",
+      "sha256": "27636743ac4ed033058709e929c5d548b85e172773133e7ed0ba388f3fbf8dec",
+      "size": 11963
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/rpc/error.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/rpc/error.md.txt",
+      "sha256": "21480069f3a015412323d55d5e015a3a4667ce07e75e256d8d854105803dbbf3",
+      "size": 4693
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/rpc/filter.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/rpc/filter.md.txt",
+      "sha256": "8698d77b190866147be6d0ee48047e6e513916e67496382406cfdefe540d074b",
+      "size": 4947
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/rpc/healthcheck.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/rpc/healthcheck.md.txt",
+      "sha256": "f8893326f382afd0e0670ece9d340ab4dd41efd20726d033d5e35867e7329167",
+      "size": 2966
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/rpc/openapi.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/rpc/openapi.md.txt",
+      "sha256": "27ef62ae3b44979307dfe74035f3c28dae8ea331a0474f8f481209dd53b0830c",
+      "size": 11237
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/rpc/protocol.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/rpc/protocol.md.txt",
+      "sha256": "ac59d285c8b79dc08ba5659ab4d9d64522344706c7fe57f1df046982add54d27",
+      "size": 4946
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/rpc/retry.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/rpc/retry.md.txt",
+      "sha256": "c60cbe2e9ed9f09a986a02796166a5c50457840ed60cc04e0d71f6ebc0f45636",
+      "size": 4781
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/rpc/start-check.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/rpc/start-check.md.txt",
+      "sha256": "790ac962d99f224ddd78e71e3779fe1f45f157bed56a3d7e0253e8d59ceb0fe9",
+      "size": 1503
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/rpc/streaming.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/rpc/streaming.md.txt",
+      "sha256": "b0ed39417e916e1bbe5191526d026db025f107f5aec8b289026765d7a3dce3f3",
+      "size": 9829
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/rpc/timeout.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/rpc/timeout.md.txt",
+      "sha256": "89c543f0dc85a9a92694fcd274f961bd01d7f83e2c26a886007b46bffa1bac6a",
+      "size": 3980
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/service-discovery/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/service-discovery/_index.md.txt",
+      "sha256": "b018c5ef30c039305bc092bba8c742f7c94c5ca1e93a1a73cde65073bf774851",
+      "size": 417
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/service-discovery/application-level-service-discovery.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/service-discovery/application-level-service-discovery.md.txt",
+      "sha256": "bc4b2dde8376d52cf0374b8bc34c3426a087bc5e5bd180aeff70fcd0d09200b9",
+      "size": 6841
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/service-discovery/multi_registry.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/service-discovery/multi_registry.md.txt",
+      "sha256": "dd153fb3265a73f0f898eed82d82ca73b7eb0119add71a8e31626c38a0d45a5c",
+      "size": 6541
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/service-discovery/nacos.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/service-discovery/nacos.md.txt",
+      "sha256": "e5e8c70c4d33780be3bf9373025664fd9b4461944786ec25f3d289cabaa223d8",
+      "size": 4763
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/service-discovery/zookeeper.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/service-discovery/zookeeper.md.txt",
+      "sha256": "9929a0339cbc15dd8ce180c930230207e85ee865afcd5a65a460f4b928037152",
+      "size": 5155
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/traffic/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/traffic/_index.md.txt",
+      "sha256": "4a18fc7e4db0eafa7764b07cc640e585f26233bd5d620b9fa0c2493f61122407",
+      "size": 313
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/traffic/affinity_router.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/traffic/affinity_router.md.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/traffic/condition_router.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/traffic/condition_router.md.txt",
+      "sha256": "8369beef354e6040bc395b21f3130791e414f6cfd9b5f7d6c8db943ff6208672",
+      "size": 5434
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/traffic/script_router.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/traffic/script_router.md.txt",
+      "sha256": "988008605a88078f6691c65088acdba3dae2abdbe5c09cb2b486683f3f29d723",
+      "size": 4893
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/traffic/sentinel.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/traffic/sentinel.md.txt",
+      "sha256": "7fb9a3ad3d01e3cce289d4a0dcf2f32213bfbf8bb9a31f46c2e89d7c3626f112",
+      "size": 1372
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/traffic/tag_router.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/traffic/tag_router.md.txt",
+      "sha256": "9ecb03317c16534657b38fb8ca8859b9dea65992fb67463cb60e5d4f3e190214",
+      "size": 7116
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/transaction/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/transaction/_index.md.txt",
+      "sha256": "42ac6d9fbf3900d0fbebb6309a9e789329331c13276cdbbda819a071c0f4417d",
+      "size": 106
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/tutorial/transaction/seata.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/tutorial/transaction/seata.md.txt",
+      "sha256": "6e695e0a8b96773f538d400ce4f0c590c6920e63cb28e9f6354ce613a47fd5af",
+      "size": 481
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/golang-sdk/versions.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/golang-sdk/versions.md.txt",
+      "sha256": "2dd5d6813d37d09b670ae2bcbcbbaf9fbed65d8eb72bfcbd4380c80e584ecb0c",
+      "size": 3828
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/mannual/java-sdk/tasks/protocols/triple/idl.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/mannual/java-sdk/tasks/protocols/triple/idl.md.txt",
+      "sha256": "39e0b2a0fc6c8c1aa160f86244809ab21cb2736bd1d7483bc613e9919770daa6",
+      "size": 9313
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/_index.md.txt",
+      "sha256": "6c5c8dd1483341b10e9b500819bdcd4b463a6106d22764e6a843391b0c11467c",
+      "size": 2196
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/_index.md.txt",
+      "sha256": "d79f791c0ce7e4149b479fbb5aefcb26af6a8c0ffd292585218bde90610dec6f",
+      "size": 259
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/ai/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/ai/_index.md.txt",
+      "sha256": "1fc60223bbc8a5498d7bd82bf3e1c3dd15055e7b75931ff72f8e89ab850443b0",
+      "size": 312
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/ai/endpoint.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/ai/endpoint.md.txt",
+      "sha256": "0bdeca9c75c9e2fd5c3ff3cb7c785e87c6667adb5cb9c44326911cd427d6f424",
+      "size": 5300
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/ai/kvcache.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/ai/kvcache.md.txt",
+      "sha256": "3f83b9ecc47970f14e4498fcbb401a0a2c79ce3e93db1cd137c961bf7d303887",
+      "size": 5945
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/ai/mcp.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/ai/mcp.md.txt",
+      "sha256": "985a1b84133cca63c0c3f1f828ebbab4a7b3c6ac59baf87c25b99b04203b3e69",
+      "size": 17843
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/ai/registry.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/ai/registry.md.txt",
+      "sha256": "55c3837b3b486e7d1e334c06464218925031e7042a38b81eeaae64f4f778f7d1",
+      "size": 7349
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/install/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/install/_index.md.txt",
+      "sha256": "8bfbfd3d2d0120c851e22225f3a24dacd1ed8cce794e44ea9ddc04cbdcfdde98",
+      "size": 310
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/install/kubernetes.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/install/kubernetes.md.txt",
+      "sha256": "f9aee865a75f22ed52b027c95aebcc844671741633c17de2b31b0e7bc23469d7",
+      "size": 992
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/_index.md.txt",
+      "sha256": "b0a88527bd247deb049164b9896e39d69404a69457d619fe3e470454441bd85c",
+      "size": 319
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/dev/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/dev/_index.md.txt",
+      "sha256": "6bd13d32f51dcf438bfe6d90f609fa34d8596a6c51b55fbcf79e9e9087378625",
+      "size": 266
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/dev/dubbo-pilot.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/dev/dubbo-pilot.md.txt",
+      "sha256": "c215c9cd7a522c9dc1629ae9ba3a550f4861955adb594d6ccb1b8a45e6e4ef37",
+      "size": 6319
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/dev/filter-extension.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/dev/filter-extension.md.txt",
+      "sha256": "6f1ec3c8ff85e646e9798c254abd0009cebb1ca00f84719bd31c52651e90df78",
+      "size": 3330
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/dev/filter.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/dev/filter.md.txt",
+      "sha256": "23af34f9240fea251866eb62e2e14146c874aa606c4261fa2637021d858f320e",
+      "size": 6137
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/dev/log.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/dev/log.md.txt",
+      "sha256": "2e675810e26f48f8d5ab191b940062ece386ea077379636a0d96b7413f967e44",
+      "size": 763
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/dev/trie.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/dev/trie.md.txt",
+      "sha256": "d10163d571c4da9676ccfa8fbf59f4e3d476bab60a828ed6822bfd100c5ebe50",
+      "size": 14007
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/faq.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/faq.md.txt",
+      "sha256": "0f918b4c38063e358ef4b9299cfcb74cb6bfb25993915f9fde9fb914246c9715",
+      "size": 512
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/_index.md.txt",
+      "sha256": "756eab7672b6264d6837c9e016269b2c73f3deaae0331e9de28aaee711dddb9e",
+      "size": 419
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/adapter/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/adapter/_index.md.txt",
+      "sha256": "c65dddbff563683cc4d0b7b0d96bf97c8c866739a088fc7a0563d9dc82bb2a07",
+      "size": 331
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/adapter/dubbo.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/adapter/dubbo.md.txt",
+      "sha256": "c2a71b09f1f89496a3ca4ffb2f7dbf34723231067b07ea99ad5a7104a88fabf0",
+      "size": 391
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/adapter/springcloud.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/adapter/springcloud.md.txt",
+      "sha256": "2a4f33c2bd9b1928f9ccf89011e24c0a61b31ea7aae15d680280d0a460d8e0c9",
+      "size": 436
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/api.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/api.md.txt",
+      "sha256": "59a1e70e5421e95d56293248abbc5f04b2adc3a8a7ec3199816d93d404695662",
+      "size": 3981
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/appendix/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/appendix/_index.md.txt",
+      "sha256": "7168b20947b3327bd78c241b1722f1ee9b491e0495959a05bb2c652f598e7ab3",
+      "size": 311
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/appendix/http-to-dubbo-default-stragety.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/appendix/http-to-dubbo-default-stragety.md.txt",
+      "sha256": "69dad68f3b5cc11f872684b3df461f3d6ecb173a4ce4ed7bbfd13aa251ef6c2f",
+      "size": 11366
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/config.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/config.md.txt",
+      "sha256": "5064ed1e106da0bc6cae00338588e580227e70a7abae2d1534141620094b8ed5",
+      "size": 3897
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/configurations.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/configurations.md.txt",
+      "sha256": "4eab9709271e1bca8865aa5a50412171f5ee9014ec67f994acb1b5539078894c",
+      "size": 6247
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/deployment.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/deployment.md.txt",
+      "sha256": "7ebda9da0060e3d108f0f0d8dd354ef7adf31be78138361fd7ecc786a9e0748f",
+      "size": 2396
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/httpfilter/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/httpfilter/_index.md.txt",
+      "sha256": "9f451c2fd0fc3d596c023df465922dff0e7095e5949a361d79a0567cfe514eae",
+      "size": 355
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/httpfilter/dubbo.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/httpfilter/dubbo.md.txt",
+      "sha256": "3560efe3db273391077f83ee4847b7f80dcc0fc3e8a10f55b118a79b87814b21",
+      "size": 3176
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/httpfilter/hystrix.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/httpfilter/hystrix.md.txt",
+      "sha256": "ed7a7562658e4047efe345defe9c54317b94fd594d19549c3990cbfc6e0d3b72",
+      "size": 415
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/httpfilter/metric.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/httpfilter/metric.md.txt",
+      "sha256": "4f02d68bcfcacdd25232c201e1fdbd9ec89a5cd19a120d6c53becbdbbce7bc11",
+      "size": 9937
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/httpfilter/opa.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/httpfilter/opa.md.txt",
+      "sha256": "e6f0998cbef4bb55ba813819e8ffe3c294368297f01e5adc004910487b01b25c",
+      "size": 4402
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/httpfilter/ratelimit.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/httpfilter/ratelimit.md.txt",
+      "sha256": "3fe395ca056a390a10020b8203d7452a448c6e354cbbc7e91188ab7be7fb33d6",
+      "size": 432
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/httpfilter/saml.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/httpfilter/saml.md.txt",
+      "sha256": "531e06268aed8ac5a8f4fa3e0379e930d600204a0fb3d64bdced40e08b8687c3",
+      "size": 4602
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/listener/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/listener/_index.md.txt",
+      "sha256": "fe9ae00bda65e4091a558f68b76896e9277177e1fa6e9e955d59f5fc09b6a617",
+      "size": 338
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/listener/http.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/listener/http.md.txt",
+      "sha256": "19ecb4fb3382db501bd839d70c5ece41eb6c9554dff1d5f72b22914cd2cfe4e2",
+      "size": 1614
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/listener/http2.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/listener/http2.md.txt",
+      "sha256": "037d609f75a33ece12b8497d833126c7d593ebb14a3439f52153b786f4323c5e",
+      "size": 417
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/listener/tcp.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/listener/tcp.md.txt",
+      "sha256": "7f76d49a4c5c5660a82fc453782942f907d52cc1e3556946bfa50434dd4a7c2a",
+      "size": 403
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/listener/triple.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/listener/triple.md.txt",
+      "sha256": "3f7d55f6fa129de8b59dba616cb3d6689469ba1e548753460690479bedb3d4e5",
+      "size": 424
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/networkfilter/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/networkfilter/_index.md.txt",
+      "sha256": "86e5d58873e73a2f00b3fa5b0653a90d90fcd059453071d08156602fbb86d8d0",
+      "size": 376
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/networkfilter/dubbo.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/networkfilter/dubbo.md.txt",
+      "sha256": "12a52bc4d72b6c7553de588f6713b490f2bce027edca7ab24861a21e178a82c8",
+      "size": 452
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/networkfilter/grpc-reflection.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/networkfilter/grpc-reflection.md.txt",
+      "sha256": "f1c81041df534158cb05cf22b6304cdf12376eb1d7b1b93eb3f10221a70a1766",
+      "size": 7827
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/networkfilter/grpc.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/networkfilter/grpc.md.txt",
+      "sha256": "20f3cd2f735593e2d79cb5dfbb0aab04656613a999f35b8ac2e5dccbff4d506b",
+      "size": 2855
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/networkfilter/http.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/networkfilter/http.md.txt",
+      "sha256": "d178aa589301f6119d6bbdc13fc8ab2d60469226ea2ed92e6550862a9675f3aa",
+      "size": 618
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/quality/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/quality/_index.md.txt",
+      "sha256": "62201b35cc6ff2001517f6e6bede5961fa0891b8e04c7eec8557043392c105fe",
+      "size": 325
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/quality/performance.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/quality/performance.md.txt",
+      "sha256": "f14d594cab1213e7116fdd019f89b31548246ba51bedbe925a11054e185264ce",
+      "size": 388
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/quality/stability.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/quality/stability.md.txt",
+      "sha256": "d8f920c4600422910d205067603428947e75fb5359796c36be8665ce1ed54dc3",
+      "size": 393
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/quickstart.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/quickstart.md.txt",
+      "sha256": "7f218f584c17256078b7e9bf9c8c8875c5e7b88e91ad42f3662ea4365690a156",
+      "size": 5181
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/samples/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/samples/_index.md.txt",
+      "sha256": "273404ac6477a7879f633cbbece5df6d0c282f11859425bdc3070835fda528cc",
+      "size": 325
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/samples/dubbo/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/samples/dubbo/_index.md.txt",
+      "sha256": "a4905fe7322aefcb20f26b78c3824a12d01fe2d2ca6951eca564640f0862465f",
+      "size": 337
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/samples/dubbo/dubbo-body.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/samples/dubbo/dubbo-body.md.txt",
+      "sha256": "22200aab700fe5762970773ffddbb7a037e84aa9872ee8278b4370cead8207cc",
+      "size": 3256
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/samples/dubbo/dubbo-error.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/samples/dubbo/dubbo-error.md.txt",
+      "sha256": "4b3444a6ffb46ac39c89b3dd81185be5ebe2a7e34ed0e2bcd6eab27e636e4749",
+      "size": 3201
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/samples/dubbo/dubbo-incomplete.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/samples/dubbo/dubbo-incomplete.md.txt",
+      "sha256": "c179c424d7c68f73f010e6311fe3432fd9472c0e6655efe69dec04d1660b14da",
+      "size": 1005
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/samples/dubbo/dubbo-mix.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/samples/dubbo/dubbo-mix.md.txt",
+      "sha256": "19f8520934c8d92af97addc9bacf778e54b97a3cb277149e52d140525ed5dcd6",
+      "size": 3122
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/samples/dubbo/dubbo-multi.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/samples/dubbo/dubbo-multi.md.txt",
+      "sha256": "a677eb689e58ae0b069db54ab27985cf5ca05aa9a964747a78fd619d7a7fc5f8",
+      "size": 5178
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/samples/dubbo/dubbo-query.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/samples/dubbo/dubbo-query.md.txt",
+      "sha256": "e0d7c982f4e7e19e5b7642e6aff9cf566ac51d88ae49abc0a86a77ba59192704",
+      "size": 3054
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/samples/dubbo/dubbo-simple-run.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/samples/dubbo/dubbo-simple-run.md.txt",
+      "sha256": "2145a6b995f0746cc7c273dd6920559cc65dc6aef4f3fdb3e9e11024b1324634",
+      "size": 1402
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/samples/dubbo/dubbo-universality.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/samples/dubbo/dubbo-universality.md.txt",
+      "sha256": "38808d0a3cc1a89dbdda7d8207e11013b624d38bc8e1ff76797d2f1431d74acf",
+      "size": 5143
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/samples/dubbo/dubbo-uri.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/samples/dubbo/dubbo-uri.md.txt",
+      "sha256": "934954e7caeb5642fd68bf71c3f2cae0f9ffa26f695e28bd7b98139abbe5834b",
+      "size": 3246
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/samples/dubbo/dubbo.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/samples/dubbo/dubbo.md.txt",
+      "sha256": "01276d00bb43fb1d741c2b88899550b7690eaba07f6bb3ef1a4d70a2b7ef9791",
+      "size": 828
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/samples/http/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/samples/http/_index.md.txt",
+      "sha256": "6ce1ed7900453f89c126999b3f892ff808bb6f4540494e3277aeb4a363aaf6b3",
+      "size": 353
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/samples/http/grpc/http-grpc.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/samples/http/grpc/http-grpc.md.txt",
+      "sha256": "0ca25a9c7cc2f61174ff50cbe2be8b094fe908e208b461df1e30ec116338ca74",
+      "size": 3073
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/samples/http/simple/http-http.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/samples/http/simple/http-http.md.txt",
+      "sha256": "6b916e2fb12cfaab99f87050ddc243bd46c114d6a445825fdd70905d8829275f",
+      "size": 2165
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/samples/http_proxy.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/samples/http_proxy.md.txt",
+      "sha256": "6001c17b6e0c6b73637057eb6da9318357f6b4084948b9a5d10e165d8621d619",
+      "size": 2304
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/samples/http_to_dubbo.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/samples/http_to_dubbo.md.txt",
+      "sha256": "1201dd890d35f78ac9634a2c11e85d06845afefa5f57747abba6405480cf9d2c",
+      "size": 460
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/samples/https.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/samples/https.md.txt",
+      "sha256": "1c7e41cbf46e0e57a0db4734baf89d02c26fe41003f59870d26724c1f5b986e7",
+      "size": 404
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/samples/mock.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/samples/mock.md.txt",
+      "sha256": "4751940f26588782619113f681d27aba4d9de1bcf01368dbac2213fbb262a8c1",
+      "size": 982
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/samples/others/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/samples/others/_index.md.txt",
+      "sha256": "7aff6534a2ab1a78281775991d00ab174541b43a96fc0be1d6ca02f14fb03de8",
+      "size": 352
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/samples/others/auth-filter.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/samples/others/auth-filter.md.txt",
+      "sha256": "085d10d1903f7998d7daee99bc13dcfeb81dbee0059cce3d77bcd5cdaead526f",
+      "size": 3654
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/samples/others/fail-inject.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/samples/others/fail-inject.md.txt",
+      "sha256": "4173680c1ccaa5f5baffeafb5dcdc3e8978f9518eff12043d7fe0ec10fe6c2bc",
+      "size": 2261
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/samples/others/jaeger.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/samples/others/jaeger.md.txt",
+      "sha256": "2e63a91d17ca3b3f62a5cc4905261113aba5db02d187dd065f3704a0a550428e",
+      "size": 707
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/samples/others/prometheus.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/samples/others/prometheus.md.txt",
+      "sha256": "6170bc6bdfc4abbfed121ca6dc9d143b5219a3a8f9ab32105882b2d94d70321b",
+      "size": 4194
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/samples/springcloud/springcloud-springcloud.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/samples/springcloud/springcloud-springcloud.md.txt",
+      "sha256": "263c7a1e908ccea59b122ea26b25c55384ae6e3afbed215754c81d2c6c5b2238",
+      "size": 1120
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/other/user/start.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/other/user/start.md.txt",
+      "sha256": "df87cb7d0bb5e68eea6e34c67f8b8024efd068a2e3676db46bae6e76963288ce",
+      "size": 1546
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/overview/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/overview/_index.md.txt",
+      "sha256": "7de879d5e49de77354b7af73666dd6430cd5b218bb7fbd27a3bf1110133f546f",
+      "size": 4115
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/overview/gatewayapi.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/overview/gatewayapi.md.txt",
+      "sha256": "b6773f7eceb8ed243d2181e2357f8c0728c022937fba10e1318e1f8c6b3d1266",
+      "size": 1913
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/overview/gatewayapi_extensions/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/overview/gatewayapi_extensions/_index.md.txt",
+      "sha256": "3d32aa9f07a9b7c28d1c1022bb8133d6fd8246909cb9fd02a88552ac659ce96d",
+      "size": 1084
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/tasks/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/tasks/_index.md.txt",
+      "sha256": "1bd15acbd936873ddfa79cedb1a0c017f4d2045269c12a6c5cffe3d3576472c8",
+      "size": 313
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/tasks/traffic/_index.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/tasks/traffic/_index.md.txt",
+      "sha256": "1ababa3d97207f7d000bdef004a20bacb610df496fe143c5b7177602396e1b34",
+      "size": 269
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/pixiu/tasks/traffic/httpproxy.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/pixiu/tasks/traffic/httpproxy.md.txt",
+      "sha256": "19dff6f61d566fe65f87714a7d6e71a9855bae95d137477cbbbacf925b12df36",
+      "size": 2024
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "content/zh-cn/overview/reference/protocols/triple.md",
+      "snapshot": "sources/dubbo-website/content/zh-cn/overview/reference/protocols/triple.md.txt",
+      "sha256": "a4e43f2c8e2efa62fde0143e5435e39443913325bc57f5c7541d057efe40489c",
+      "size": 9375
+    },
+    {
+      "repo": "dubbo-go",
+      "path": "LICENSE",
+      "snapshot": "sources/dubbo-go/LICENSE",
+      "sha256": "741694e62e2b6d23d1272e4c6635a35f03ee16cf992b029bd03a5eeb87e2370f",
+      "size": 11829
+    },
+    {
+      "repo": "dubbo-go",
+      "path": "NOTICE",
+      "snapshot": "sources/dubbo-go/NOTICE",
+      "sha256": "c6987e8a94609609ebe051b2bf6e4e3513726e7dddb0155d0c085706df1958e9",
+      "size": 169
+    },
+    {
+      "repo": "dubbo-website",
+      "path": "LICENSE",
+      "snapshot": "sources/dubbo-website/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357
+    }
+  ],
+  "counts": {
+    "releases": 48,
+    "discussions": 56,
+    "closed_discussions": 47,
+    "comments": 39,
+    "replies": 22
+  },
+  "completed_at": "2026-09-20T03:08:59.376634+00:00",
+  "api_snapshots": [
+    {
+      "snapshot": "sources/discussions.json",
+      "sha256": "04a66e26eef0c6b9bb982854f39957f3094943c472fbfaf43c6f056916379ed3",
+      "size": 818878
+    },
+    {
+      "snapshot": "sources/releases.json",
+      "sha256": "22cedadd710017aa2dd93d9cf57703bae31d2c94975fa2d201a932320c15cf7b",
+      "size": 286413
+    },
+    {
+      "snapshot": "sources/discussion-coverage.json",
+      "sha256": "111bdf474c72513ab89f6dd759799e00c0a4da9429f0762fff3123a6570ed5a6",
+      "size": 5319
+    },
+    {
+      "snapshot": "sources/versions/v1.5.9-go.mod",
+      "sha256": "047ca8d4579ac115b3020152f339d4e2db61d6e197925411b9d53002a3611c83",
+      "size": 1567
+    },
+    {
+      "snapshot": "sources/versions/v3.0.0-go.mod",
+      "sha256": "8688ada6d9ca393b0d7f56269a7d7bf903695941a8d0e74f63c4831c52d5764e",
+      "size": 1935
+    },
+    {
+      "snapshot": "sources/versions/v3.1.1-go.mod",
+      "sha256": "bee0b833b99d7352ae75d89b72ca8ed41d186caa70f421165090ee1ad9eac578",
+      "size": 3485
+    },
+    {
+      "snapshot": "sources/versions/v3.2.0-rc1-go.mod",
+      "sha256": "5df7e561de3e910a05cd0cab46b16f953fad58954e33990cabe55b7681297148",
+      "size": 6599
+    },
+    {
+      "snapshot": "sources/versions/v3.3.0-go.mod",
+      "sha256": "a2d82b3e40dd6ec0b7aaeff01d3b0a011bcd1296b270bf787c027e9b6cfaa237",
+      "size": 6742
+    },
+    {
+      "snapshot": "sources/versions/v3.3.1-go.mod",
+      "sha256": "1bb8e9fc4fbb631c5db1ec14f3332df1d6072891ec97be3c6af35c59d6b165e2",
+      "size": 7136
+    },
+    {
+      "snapshot": "sources/versions/v3.3.2-go.mod",
+      "sha256": "b1f800277de0c65c2b5e4864761d27e37d7ae343a398c2ebd3668eb680fe2fe4",
+      "size": 6869
+    }
+  ]
+}

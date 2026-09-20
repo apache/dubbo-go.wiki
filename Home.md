@@ -1,85 +1,35 @@
-# Apache Dubbo-Go [中文](https://github.com/apache/dubbo-go/blob/master/README_CN.md) #
+# Apache Dubbo-go Wiki
 
-[![Build Status](https://travis-ci.org/apache/dubbo-go.svg?branch=master)](https://travis-ci.org/apache/dubbo-go)
-[![codecov](https://codecov.io/gh/apache/dubbo-go/branch/master/graph/badge.svg)](https://codecov.io/gh/apache/dubbo-go)
-[![go.dev reference](https://img.shields.io/badge/go.dev-reference-007d9c?logo=go&logoColor=white&style=flat-square)](https://pkg.go.dev/github.com/apache/dubbo-go?tab=doc)
-[![Go Report Card](https://goreportcard.com/badge/github.com/apache/dubbo-go)](https://goreportcard.com/report/github.com/apache/dubbo-go)
-![license](https://img.shields.io/badge/license-Apache--2.0-green.svg)
+Dubbo-go 的使用、维护与社区知识入口。这里把官网教程、主仓库文档、Discussions。
 
----
-Apache Dubbo Go Implementation.
+**新用户从 [快速开始](https://github.com/apache/dubbo-go/wiki/Getting-Started) 阅读；已有项目先看 [版本与升级](https://github.com/apache/dubbo-go/wiki/Versions-and-Migration)。** 本轮整理于 2026-09-20；[发布记录](https://github.com/apache/dubbo-go/wiki/Releases)
 
-## License
+## 按任务阅读
 
-Apache License, Version 2.0
+| 我想做什么 | 入口 |
+| --- | --- |
+| 跑通第一个 Triple RPC | [快速开始](https://github.com/apache/dubbo-go/wiki/Getting-Started) |
+| 了解框架和调用链 | [架构与扩展](https://github.com/apache/dubbo-go/wiki/Architecture) |
+| 使用 YAML、注册中心、应用级服务发现 | [配置与服务发现](https://github.com/apache/dubbo-go/wiki/Configuration-and-Discovery) |
+| 配置超时、重试、路由、限流和可观测性 | [治理与运维](https://github.com/apache/dubbo-go/wiki/Governance-and-Operations) |
+| 使用生成器、CLI、OpenAPI、配置 Schema | [工具链](https://github.com/apache/dubbo-go/wiki/Tooling) |
+| 找到全部功能教程和示例 | [专题导读](https://github.com/apache/dubbo-go/wiki/Guides) |
+| 解决发现失败、调用失败、版本不匹配 | [问题排查](https://github.com/apache/dubbo-go/wiki/Troubleshooting) |
+| 升级版本，检查破坏性变化 | [版本与升级](https://github.com/apache/dubbo-go/wiki/Versions-and-Migration) |
+| 查会议记录、提案、社区问答或参与贡献 | [社区与贡献](https://github.com/apache/dubbo-go/wiki/Community) · [Discussions](https://github.com/apache/dubbo-go/wiki/Discussions) |
 
-## Release note ##
+## 按来源查找
 
-[v1.4.0 - Mar 17, 2020](https://github.com/apache/dubbo-go/releases/tag/v1.4.0)
+| 资料库 | 收录内容 |
+| --- | --- |
+| [官网资料](https://github.com/apache/dubbo-go/wiki/Website-Index) | 中英文 Go SDK 手册、旧版教程、技术博客，以及其他栏目中的关联资料 |
+| [仓库文档](https://github.com/apache/dubbo-go/wiki/Repository-Docs) | README、CONTRIBUTING、CHANGELOG、各工具和模块文档 |
+| [讨论资料](https://github.com/apache/dubbo-go/wiki/Discussions) | 全部公开 Discussion，包括已关闭讨论、评论、回复和已采纳答案 |
+| [发布说明](https://github.com/apache/dubbo-go/wiki/Releases) | 框架正式版、预发布版、独立工具 Release 的完整正文 |
+| [历史 Wiki](https://github.com/apache/dubbo-go/wiki/Archive) | 2021 年及以前的设计、使用指南、性能测试、路线图、贡献规范和附件 |
 
-[v1.3.0 - Mar 1, 2020](https://github.com/apache/dubbo-go/releases/tag/v1.3.0)
+## 如何理解这些资料
 
-[v1.2.0 - Nov 15, 2019](https://github.com/apache/dubbo-go/releases/tag/v1.2.0)
+专题页是重新整理的阅读路径；带来源标记的阅读页保留原文观点和版本上下文。旧教程仍可查阅，但原文中的“最新”“推荐”、旧仓库路径、性能数字和 TODO 都应按当时背景理解。**Discussion 关闭不等于问题已解决，计划也不等于已发布能力。**
 
-[v1.1.0 - Sep 7, 2019 the first release after transferred to apache](https://github.com/apache/dubbo-go/releases/tag/v1.1.0)
-
-[v1.0.0 - May 29, 2019 compatible with dubbo v2.6.5](https://github.com/apache/dubbo-go/releases/tag/v1.0.0)
-
-## Code design ##
-
-Extension module and layered code design based on dubbo (include protocol layer,registry layer,cluster layer,config layer and so on), Our goal is: you can implement these layered interfaces in a new way, and override the default implementation of dubbo-go[same go-for-apache-dubbo] by calling 'extension.SetXXX' of extension, and complete your special needs without modifying the source code. At the same time, you are welcome to contribute implementation of useful expansion to the community.
-
-![frame design](https://raw.githubusercontent.com/wiki/dubbo/dubbo-go/dubbo-go%E4%BB%A3%E7%A0%81%E5%88%86%E5%B1%82%E8%AE%BE%E8%AE%A1.png)
-
-About detail design please refer to [code layered design](https://github.com/dubbo/go-for-apache-dubbo/wiki/dubbo-go-V1.0-design)
-
-## Feature list ##
-
-Finished List:
-
-- Role: Consumer(√), Provider(√)
-- Transport: HTTP(√), TCP(√)
-- Codec: JsonRPC v2(√), Hessian v2(√)
-- Registry: ZooKeeper(√)
-- Cluster Strategy: Failover(√)
-- Load Balance: Random(√)
-- Filter: Echo Health Check(√)
-
-Working List:
-
-- Cluster Strategy: Failfast/Failsafe/Failback/Forking
-- Load Balance: RoundRobin/LeastActive/ConsistentHash
-- Filter: TokenFilter/AccessLogFilter/CountFilter/ActiveLimitFilter/ExecuteLimitFilter/GenericFilter/TpsLimitFilter
-- Registry: etcd/k8s/consul
-
-Todo List:
-
-- routing rule (dubbo v2.6.x)
-- monitoring (dubbo v2.6.x)
-- dynamic configuration (dubbo v2.7.x)
-- metrics (dubbo v2.7.x) waiting dubbo's quota
-
-You can know more about dubbo-go by its [roadmap](https://github.com/dubbo/go-for-apache-dubbo/wiki/Roadmap).
-
-## Quick Start
-
-The subdirectory examples shows how to use dubbo-go. Please read the [examples/README.md](https://github.com/dubbo/go-for-apache-dubbo/blob/develop/examples/README.md) carefully to learn how to dispose the configuration and compile the program.
-
-## Benchmark
-
-Benchmark project please refer to [dubbo-go-benchmark](https://github.com/dubbogo/dubbo-go-benchmark)
-
-About dubbo-go benchmarking report, please refer to:
-
-  * [Benchmark test of dubbo](https://github.com/dubbo/go-for-apache-dubbo/wiki/Benchmark-test-of-dubbo)
-  * [Benchmark test of jsonrpc](https://github.com/dubbo/go-for-apache-dubbo/wiki/Benchmark-test-of-jsonrpc)
-
-## [User List](https://github.com/dubbo/go-for-apache-dubbo/issues/2)
-
-![ctrip](https://pic.c-ctrip.com/common/c_logo2013.png)
-
-## Dev Plan
----
-  - [Roadmap](https://github.com/dubbo/dubbo-go/wiki/Roadmap)   
-    - [x] [task 1 tcp/hessian implementation ](https://github.com/dubbo/dubbo-go/wiki/Roadmap-task-1-TODO-LIST)   
-    - [ ] [task 2 Reconstruction as dubbo](https://github.com/dubbo/go-for-apache-dubbo/wiki/dubbo-go-V2.6-design)
+已发现的版本冲突、迁移注意事项集中放在 [版本与升级](https://github.com/apache/dubbo-go/wiki/Versions-and-Migration)。完整范围、提交、采集时间和统计见 [来源清单](https://github.com/apache/dubbo-go/wiki/Sources)；补充和更新方法见 [文档维护](https://github.com/apache/dubbo-go/wiki/Maintenance)。
